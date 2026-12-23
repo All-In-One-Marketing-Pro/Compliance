@@ -1,0 +1,38 @@
+{
+  "id": "Competition-Act-Marketing",
+  "name": "Competition Act (Marketing)",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "74.01(1.1)",
+      "name": "Show an attainable price",
+      "description": "Test the advertised price through checkout. Include unavoidable fixed charges in the advertised price except qualifying government-imposed amounts. Record mandatory fees, conditions and a dated checkout capture.\n\nEvidence to keep\nA dated walkthrough from the first advertised price through checkout with each unavoidable fee, condition and tax identified.\n\nCA-09 · Review ad claims, pricing and endorsements\nMarketing reviewer · Before releasing or changing an ad, offer or endorsement. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/C-34/section-74.01.html",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "74.01(1)(a)",
+      "name": "Check the overall impression",
+      "description": "Review the complete ad, imagery, qualifiers and landing page for material misrepresentations. Verify service availability, benefits and restrictions. Save the approved creative and underlying proof before release.\n\nEvidence to keep\nFinal creative, the landing page, source material and a reviewer’s written assessment of the impression left by the entire offer.\n\nCA-09 · Review ad claims, pricing and endorsements\nMarketing reviewer · Before releasing or changing an ad, offer or endorsement. Review evidence monthly and test quarterly.\n\nReview task · Review Canadian ad claims, prices and disclosures\nReview an ad, an offer and an endorsement where applicable. Keep dated substantiation, permissions and the checkout test. Record fixes before release.\n\nWhen starting a project\nCanada’s Competition Act. Review the overall impression of advertising, proof of performance claims, attainable prices, testimonials and material connections before publishing. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://competition-bureau.canada.ca/en/deceptive-marketing-practices",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "74.01(1)(b)",
+      "name": "Substantiate performance claims",
+      "description": "Before making performance, effectiveness or durability claims, retain adequate and proper testing supporting the exact claim and overall impression. Reject unsupported guarantees and unrepresentative before-and-after comparisons.\n\nEvidence to keep\nThe exact claim, dates and methodology of testing, results, limitations and evidence that the substantiation predates publication.\n\nCA-09 · Review ad claims, pricing and endorsements\nMarketing reviewer · Before releasing or changing an ad, offer or endorsement. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/performance-claims-not-based-adequate-and-proper-test",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "74.01, 74.02",
+      "name": "Disclose endorsements and validate reviews",
+      "description": "Verify testimonials reflect genuine experience and authorized wording. Clearly disclose material connections, including gifts, discounts and commissions, prominently on each platform. Keep approvals and the disclosure as published.\n\nEvidence to keep\nA genuine review record, permission for the quoted wording, the material connection and dated examples of the disclosure on each channel.\n\nCA-09 · Review ad claims, pricing and endorsements\nMarketing reviewer · Before releasing or changing an ad, offer or endorsement. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/influencer-marketing-and-competition-act",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}

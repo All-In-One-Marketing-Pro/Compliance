@@ -1,0 +1,45 @@
+{
+  "id": "Alberta-PIPA",
+  "name": "Alberta PIPA",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "13.1",
+      "name": "Providers outside Canada",
+      "description": "Identify foreign service providers and locations. Where required, give advance notice explaining how to obtain relevant policies and who can answer questions. Check contracts and retain the notice and provider inventory.\n\nEvidence to keep\nAn inventory of provider locations, service purposes, a copy of the notice, the policy access route and a contact who can answer questions.\n\nTPR-01 · Review supplier access and data handling\nVendor manager · Before onboarding, at renewal and after material changes. Review evidence and test quarterly.\n\nReview task · Review service providers and outstanding exceptions\nCheck one provider’s permitted access against actual permissions and terms. Assign any discrepancy and follow it to resolution.\n\nOfficial reference\nhttps://www.alberta.ca/organization-responsibilities-for-protecting-personal-information",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "24–31",
+      "name": "Access, correction and response time",
+      "description": "Route written requests, check identity, search relevant systems and document corrections or reasons for refusal. Track the usual 45-day response period and record any lawful extension or review route.\n\nEvidence to keep\nA fictional request with deadline calculation, search and correction history, response or documented grounds for refusal.\n\nCA-04 · Handle access, correction and complaints\nPrivacy lead · On receipt of a request or complaint. Track the legal deadline separately. Review evidence monthly and test quarterly.\n\nReview task · Exercise Canadian privacy requests and breach decisions\nUse a fictional access request and breach. Verify identity, deadlines, response decisions, risk thresholds, required recipients and retention of the incident log. Keep the exercise internal.\n\nOfficial reference\nhttps://www.alberta.ca/accessing-your-personal-information",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "34.1",
+      "name": "Report breaches to Alberta’s Commissioner",
+      "description": "For information under the organization’s control, assess whether a reasonable person would see a real risk of significant harm. Notify Alberta’s Commissioner in writing without unreasonable delay if a real risk exists. Track directions on notice to individuals and document mitigation.\n\nEvidence to keep\nA written assessment of sensitivity and misuse risk, the notification decision, timing and any directions received from the Commissioner.\n\nCA-05 · Assess breach notices and maintain incident records\nIncident lead · As soon as an incident is suspected. Do not wait for a scheduled review. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://oipc.ab.ca/breach-notification/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "34–35",
+      "name": "Safeguards and retention",
+      "description": "Test role-based access and client separation, including staff and supplier access. Keep personal information only as long as reasonably needed for business or legal purposes. Record secure destruction or anonymization.\n\nEvidence to keep\nAn access review, retention justification and a redacted disposal log covering supplier copies.\n\nCA-03 · Verify accuracy, retention and disposal\nData steward · When a record changes or reaches its retention limit. Review evidence monthly and test quarterly.\n\nReview task · Test lead consent, corrections and secure disposal\nCorrect a synthetic record, reconcile downstream copies and check retention holds. Document a test disposal without removing live data.\n\nOfficial reference\nhttps://www.alberta.ca/personal-information-protection-act",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "5–7",
+      "name": "Assign responsibility and document consent",
+      "description": "Check whether Alberta PIPA or sector rules apply. Identify the privacy contact, document policies and train staff. Validate consent or another authority, reasonable purposes and minimum data before collecting, using or sharing information.\n\nEvidence to keep\nAn Alberta scope decision, named privacy contact, current training record and sample consent or exception.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nReview task · Confirm Canadian privacy scope and publish the right contacts\nConfirm who controls each flow, the applicable laws and any exclusions. Review the notices, training and processor terms. Obtain sign-off on unresolved questions before launch.\n\nWhen starting a project\nAlberta’s Personal Information Protection Act. Assess private-sector operations, overseas service providers, access, retention and breach reporting. Check whether health-sector or federal rules apply. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://www.alberta.ca/personal-information-protection-act",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}

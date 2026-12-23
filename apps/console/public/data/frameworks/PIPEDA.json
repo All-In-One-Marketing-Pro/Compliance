@@ -1,0 +1,101 @@
+{
+  "id": "PIPEDA",
+  "name": "PIPEDA",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "10.1–10.2",
+      "name": "Breach assessment and notices",
+      "description": "Assess sensitivity and likelihood of misuse. For a real risk of significant harm, the organization in control reports to the OPC and notifies affected people as soon as feasible, subject to law. Notify mitigating parties where required.\n\nEvidence to keep\nA timeline of a simulated incident, risk assessment, draft notices and the decision on each recipient. Send no external notices during the exercise.\n\nCA-05 · Assess breach notices and maintain incident records\nIncident lead · As soon as an incident is suspected. Do not wait for a scheduled review. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/section-10.1.html?txthl=shall",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "10.3",
+      "name": "Keep records of every breach",
+      "description": "Log all safeguard breaches under the organization’s control, including non-reportable events. Document decisions and retain records for at least 24 months after determining a breach occurred. Make available to the OPC on request. Regulations s. 6.\n\nEvidence to keep\nA sample register entry showing the determination date, risk rationale, reporting decision, access permissions and earliest disposal date.\n\nCA-05 · Assess breach notices and maintain incident records\nIncident lead · As soon as an incident is suspected. Do not wait for a scheduled review. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/section-6.html?wbdisable=true",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.1",
+      "name": "Accountability and service providers",
+      "description": "Identify the person responsible for privacy, document who controls each client data flow, train staff and use contracts or other means to require comparable protection from processors. Keep the designation and a reviewed supplier agreement.\n\nEvidence to keep\nA signed responsibility record, data-flow map, training record and one agreement showing the provider’s privacy duties.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nReview task · Confirm Canadian privacy scope and publish the right contacts\nConfirm who controls each flow, the applicable laws and any exclusions. Review the notices, training and processor terms. Obtain sign-off on unresolved questions before launch.\n\nTPR-01 · Review supplier access and data handling\nVendor manager · Before onboarding, at renewal and after material changes. Review evidence and test quarterly.\n\nReview task · Review service providers and outstanding exceptions\nCheck one provider’s permitted access against actual permissions and terms. Assign any discrepancy and follow it to resolution.\n\nWhen starting a project\nCanada’s Personal Information Protection and Electronic Documents Act. Check commercial data flows, cross-border transfers and provincial exemptions. Includes the ten privacy principles, appropriate purposes, breach reporting and records. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.10",
+      "name": "Investigate privacy complaints",
+      "description": "Test the published complaint channel. Log, investigate and respond to each challenge, describe available recourse, and track corrective action and policy updates. Keep redacted case records.\n\nEvidence to keep\nA complaint log, acknowledgement, investigation result, response and follow-up owner.\n\nCA-04 · Handle access, correction and complaints\nPrivacy lead · On receipt of a request or complaint. Track the legal deadline separately. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.2",
+      "name": "Identify purposes before collection",
+      "description": "Record why each lead field, call recording, pixel and CRM import is needed. Explain purposes at or before collection. Document and communicate a new purpose before reuse. Keep a dated copy of the notice.\n\nEvidence to keep\nA field-to-purpose register, a dated form or call script, and the approval for any change in purpose.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.3",
+      "name": "Meaningful consent and withdrawal",
+      "description": "Test a form for clear choices and expected consequences. Obtain meaningful consent unless a documented exception applies. Use express consent for sensitive uses as a rule. Test withdrawal and downstream suppression.\n\nEvidence to keep\nA redacted consent receipt, the wording used at sign-up and a test showing that withdrawal reaches downstream systems.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nReview task · Test lead consent, corrections and secure disposal\nRun a synthetic lead through the form and connected systems. Record choices and verify withdrawal. Trace a correction, check applicable holds and confirm secure disposal.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.4",
+      "name": "Limit collection to necessary fields",
+      "description": "Compare each field, tracking event and vendor permission with the stated purpose. Remove unnecessary or unfair collection. Record a redacted before-and-after form review.\n\nEvidence to keep\nA sample form with optional and required fields marked. Explain why each field is necessary and show removed tracking events.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.5",
+      "name": "Limit use, disclosure and retention",
+      "description": "Restrict exports, ad audiences and AI inputs to authorized purposes. Check each recipient and retention limit, respect holds, and document secure disposal or anonymization when no longer needed.\n\nEvidence to keep\nA retention schedule, a sample disclosure record and a redacted deletion or anonymization log covering processors.\n\nCA-03 · Verify accuracy, retention and disposal\nData steward · When a record changes or reaches its retention limit. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.6",
+      "name": "Keep information accurate",
+      "description": "Sample a CRM correction from source to downstream lists. Verify accuracy, completeness and currency for the use, especially decisions or disclosures. Keep a redacted reconciliation.\n\nEvidence to keep\nA fictional record before and after correction, plus confirmation that the latest value reached each recipient.\n\nCA-03 · Verify accuracy, retention and disposal\nData steward · When a record changes or reaches its retention limit. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.7",
+      "name": "Safeguards matched to sensitivity",
+      "description": "Review physical, organizational and technical protection. Test least privilege, client separation and secure transfers using synthetic leads. Record gaps and corrective actions without exposing real data.\n\nEvidence to keep\nA permissions report, transfer settings and a synthetic lead test showing that another client cannot open the record.\n\nDAT-01 · Protect lead data and separate client workspaces\nSystem administrator · Monthly and when a data route changes. Review evidence monthly and test quarterly.\n\nReview task · Test lead routing and client data separation\nUse a synthetic lead. Verify it reaches the intended account, a second account cannot open it and the test data is removed. Record any access exceptions.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.8",
+      "name": "Make privacy practices accessible",
+      "description": "Verify that the public privacy notice explains what is held, how it is used and shared, how to access it, and where to contact the privacy lead. Keep a dated URL and screenshot.\n\nEvidence to keep\nThe notice URL, dated screenshot and a test of the contact route from the public page.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4.9",
+      "name": "Individual access and correction",
+      "description": "Log written requests, verify identity, explain use and sharing, and respond within 30 days of receipt unless a lawful extension is notified on time. Correct or record disputes and preserve records for recourse. See ss. 8–9.\n\nEvidence to keep\nA redacted request timeline, response date, search record, rationale for any withheld material and correction outcome.\n\nCA-04 · Handle access, correction and complaints\nPrivacy lead · On receipt of a request or complaint. Track the legal deadline separately. Review evidence monthly and test quarterly.\n\nReview task · Exercise Canadian privacy requests and breach decisions\nUse a fictional access request and breach. Verify identity, deadlines, response decisions, risk thresholds, required recipients and retention of the incident log. Keep the exercise internal.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "5(3)",
+      "name": "Appropriate purposes and scope",
+      "description": "For each commercial flow, record jurisdiction, client and agency roles, border crossings, applicable exclusions and whether a reasonable person would find the purpose appropriate. Escalate unclear uses before launch.\n\nEvidence to keep\nA jurisdiction assessment showing the activity, parties, data locations, governing rules and documented purpose test.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}

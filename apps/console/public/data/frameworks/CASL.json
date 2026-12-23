@@ -1,0 +1,45 @@
+{
+  "id": "CASL",
+  "name": "CASL",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "10, 13",
+      "name": "Prove consent before sending",
+      "description": "Keep the opt-in wording, affirmative action, timestamp, source, purpose and sender. For implied consent, document the qualifying relationship or other basis and any expiry. Block unproven and expired entries, including imported lists.\n\nEvidence to keep\nA consent record showing source, wording, date, contact method and expiry where applicable. Include a rejected import row with personal details removed.\n\nCA-06 · Verify CASL consent and unsubscribe handling\nCampaign lead · Before a campaign, list change or software deployment. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/com500/faq500.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "11",
+      "name": "Unsubscribe and suppression",
+      "description": "Provide an easy, free unsubscribe route valid for at least 60 days after sending. Process requests without delay and within 10 business days. Test email links and SMS STOP through all connected lists, reimports and scheduled sends.\n\nEvidence to keep\nA dated test showing email unsubscribe and SMS STOP, the suppression time and the result of attempting to reimport the synthetic contact.\n\nCA-06 · Verify CASL consent and unsubscribe handling\nCampaign lead · Before a campaign, list change or software deployment. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/com500/faq500.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "6",
+      "name": "Classify each message and sender",
+      "description": "Review the content, links and purpose of email, SMS and direct-message sequences. Identify who sends or causes them to be sent and their Canadian connection. Document any full or partial exemption and its conditions before sending.\n\nEvidence to keep\nOne example per channel, a sender and client list and a written explanation of consent or the precise exemption relied on.\n\nCA-06 · Verify CASL consent and unsubscribe handling\nCampaign lead · Before a campaign, list change or software deployment. Review evidence monthly and test quarterly.\n\nReview task · Verify CASL opt-outs and telemarketing suppression\nUse isolated test records to check opt-in, sender identity and suppression after unsubscribe, SMS STOP and reimport. Check calling rules separately for voice campaigns. Do not contact real prospects.\n\nWhen starting a project\nCanada’s Anti-Spam Legislation. Check email, SMS and direct messages for consent, sender details and opt-outs. Review tracking of exemptions, routing changes and software installations where applicable. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/com500/faq500.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "6(2)",
+      "name": "Sender and contact details",
+      "description": "Identify the sender and anyone on whose behalf the message is sent as required. Verify a postal address plus a phone number, email or web address. Keep contact details valid for at least 60 days after sending. Save a sample.\n\nEvidence to keep\nA rendered email and text message with working identification and contact links. Log how long the contact details remain usable.\n\nCA-06 · Verify CASL consent and unsubscribe handling\nCampaign lead · Before a campaign, list change or software deployment. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/com500/faq500.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "7–8",
+      "name": "Routing changes and software installation",
+      "description": "For applicable commercial changes to message destinations or installation on another person’s system, verify express consent or another permitted basis, applicable disclosures and exceptions before deployment. Retain authorization and a removal or withdrawal route where required.\n\nEvidence to keep\nA deployment record showing applicable authority, function disclosures and the tested withdrawal or removal procedure. Record why this section does not apply if unused.\n\nCA-06 · Verify CASL consent and unsubscribe handling\nCampaign lead · Before a campaign, list change or software deployment. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/com500/faq500.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "Quebec-Law-25",
+  "name": "Québec Law 25",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "12–14",
+      "name": "Valid consent and limits on reuse",
+      "description": "For each use, record authority or clear, free, informed and specific consent. Separate written requests from other terms, cover sensitive data expressly as required and check restrictions on marketing and solely automated decisions.\n\nEvidence to keep\nA separate consent example for each purpose, a check for sensitive information and a record of how automated decisions are explained and reviewed.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "23",
+      "name": "End-of-purpose disposal",
+      "description": "At the end of the purpose, destroy information unless retention is legally required or lawful anonymization for serious, legitimate purposes is chosen. Verify applicable anonymization standards and keep a disposition log.\n\nEvidence to keep\nThe purpose end date, remaining legal holds and a disposal record or documented anonymization assessment.\n\nCA-03 · Verify accuracy, retention and disposal\nData steward · When a record changes or reaches its retention limit. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "27–32",
+      "name": "Access, rectification and portability",
+      "description": "Verify identity. Respond promptly within 30 days. Test a structured, commonly used export of eligible computerized data supplied by the person, excluding inferred data. Document exceptions and recourse.\n\nEvidence to keep\nA verified request timeline, a sample structured file with invented data, delivery confirmation and reasons for any exclusion.\n\nCA-04 · Handle access, correction and complaints\nPrivacy lead · On receipt of a request or complaint. Track the legal deadline separately. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "3.1–3.2",
+      "name": "Privacy governance and contact",
+      "description": "Confirm the person in charge and any written delegation. Publish the title and contact route and explain approved privacy governance, responsibilities, retention and complaint handling in clear language.\n\nEvidence to keep\nA dated contact listing, written delegation if used, approved governance practices and a complaint intake test.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nReview task · Confirm Canadian privacy scope and publish the right contacts\nConfirm who controls each flow, the applicable laws and any exclusions. Review the notices, training and processor terms. Obtain sign-off on unresolved questions before launch.\n\nWhen starting a project\nQuébec’s private-sector privacy law as amended by Law 25. Review responsibility, system and transfer assessments, tracking, consent, incident records, portability and disposal for projects within scope. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "3.3, 17",
+      "name": "Privacy impact assessments and transfers",
+      "description": "Consult the privacy lead from the outset of covered system projects. Assess transfers and outsourced processing outside Québec before they begin. Document adequate protection and the required written agreement.\n\nEvidence to keep\nThe privacy impact assessment, consultation record, transfer decision, safeguards, destination review and signed terms where required.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "3.5–3.8",
+      "name": "Confidentiality incidents",
+      "description": "Contain harm, consult the privacy lead and log all incidents. For risk of serious injury, promptly notify the CAI and affected individuals subject to law. Keep the register current for at least five years from awareness.\n\nEvidence to keep\nA simulated register entry, time of awareness, risk assessment, record retention date and draft notifications with their intended timing.\n\nCA-05 · Assess breach notices and maintain incident records\nIncident lead · As soon as an incident is suspected. Do not wait for a scheduled review. Review evidence monthly and test quarterly.\n\nReview task · Exercise Canadian privacy requests and breach decisions\nUse a fictional incident. Document who controls the data, who must be alerted, whether notice is triggered and when to act. Check the client escalation route and retention period. Do not send real notices during the exercise.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cr/A-2.1%2C%20R.%203.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "8–9.1",
+      "name": "Tracking transparency and privacy defaults",
+      "description": "Review online privacy notices and identify tracking, location and profiling functions before use. Explain how to activate them. Test the highest confidentiality defaults where required, accounting for statutory exceptions.\n\nEvidence to keep\nA fresh-browser test with dated screenshots of notices, default settings and changes after activating or disabling each function.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nReview task · Test lead consent, corrections and secure disposal\nRun a synthetic lead through the form and connected systems. Record choices and verify withdrawal. Trace a correction, check applicable holds and confirm secure disposal.\n\nOfficial reference\nhttps://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}
