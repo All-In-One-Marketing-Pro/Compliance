@@ -19,18 +19,12 @@
 // SOFTWARE.
 
 import { CaretDownIcon, PlusIcon } from "@phosphor-icons/react";
-import { TwentyOneCFRPart11 } from "@probo/ui/src/Atoms/Frameworks/21CFRPart11";
 import { CanadaPrivacy } from "@probo/ui/src/Atoms/Frameworks/CanadaPrivacy";
-import { CCPA } from "@probo/ui/src/Atoms/Frameworks/CCPA";
-import { DORA } from "@probo/ui/src/Atoms/Frameworks/DORA";
-import { FERPA } from "@probo/ui/src/Atoms/Frameworks/FERPA";
 import { GDPR } from "@probo/ui/src/Atoms/Frameworks/GDPR";
-import { HDS } from "@probo/ui/src/Atoms/Frameworks/HDS";
 import { HIPAA } from "@probo/ui/src/Atoms/Frameworks/HIPAA";
 import { ISO27001 } from "@probo/ui/src/Atoms/Frameworks/ISO27001";
 import { ISO27701 } from "@probo/ui/src/Atoms/Frameworks/ISO27701";
 import { ISO42001 } from "@probo/ui/src/Atoms/Frameworks/ISO42001";
-import { NIS2 } from "@probo/ui/src/Atoms/Frameworks/NIS2";
 import { PCIDSS } from "@probo/ui/src/Atoms/Frameworks/PCIDSS";
 import { SOC2 } from "@probo/ui/src/Atoms/Frameworks/SOC2";
 import { Button } from "@probo/ui/src/v2/Button/Button";
@@ -108,24 +102,9 @@ const builtinFrameworks: BuiltinFramework[] = [
     logo: className => <HIPAA className={className} />,
   },
   {
-    id: "CCPA",
-    name: "CCPA",
-    logo: className => <CCPA className={className} />,
-  },
-  {
-    id: "NIS2",
-    name: "NIS 2",
-    logo: className => <NIS2 className={className} />,
-  },
-  {
     id: "GDPR",
     name: "GDPR",
     logo: className => <GDPR className={className} />,
-  },
-  {
-    id: "DORA",
-    name: "DORA",
-    logo: className => <DORA className={className} />,
   },
   {
     id: "ISO27701-2025",
@@ -136,21 +115,6 @@ const builtinFrameworks: BuiltinFramework[] = [
     id: "ISO42001-2023",
     name: "ISO 42001 (2023)",
     logo: className => <ISO42001 className={className} />,
-  },
-  {
-    id: "21CFR-part11",
-    name: "21 CFR Part 11",
-    logo: className => <TwentyOneCFRPart11 className={className} />,
-  },
-  {
-    id: "HDS",
-    name: "HDS",
-    logo: className => <HDS className={className} />,
-  },
-  {
-    id: "FERPA",
-    name: "FERPA",
-    logo: className => <FERPA className={className} />,
   },
   {
     id: "PCI-DSS",
