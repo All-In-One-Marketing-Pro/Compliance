@@ -54,6 +54,13 @@
       "description": "Review collection notices for purpose and a contact for questions. Limit collection to reasonable purposes. Document consent or a statutory exception, explain withdrawal consequences and test withdrawal with a synthetic lead.\n\nEvidence to keep\nA copy of the collection notice, a redacted consent record or legal basis, and a successful withdrawal test.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nReview task · Test lead consent, corrections and secure disposal\nRun a synthetic lead through the form and connected systems. Record choices and verify withdrawal. Trace a correction, check applicable holds and confirm secure disposal.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
       "best_practice": false,
       "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4–5, 6–8, 34",
+      "name": "Cross-border service providers and safeguards",
+      "description": "BC PIPA has no standalone cross-border disclosure section (unlike Alberta s.13.1). Satisfy cross-border service-provider obligations through: designating a privacy officer and written policies (ss.4–5); identifying purposes and giving collection/disclosure notice with valid consent where required (ss.6–8, 10); using reasonable security arrangements and written contracts with providers who may store or process personal information outside BC/Canada (s.34); and disclosing service providers in your privacy policy per OIPC BC guidance. Review providers' locations and contractual safeguards before granting access, and document the risk decision.",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
     }
   ]
 }
