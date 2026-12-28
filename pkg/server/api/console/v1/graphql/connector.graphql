@@ -151,6 +151,11 @@ enum ConnectorProvider
     UNIFI @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderUniFi")
     BITWARDEN
         @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderBitwarden")
+    JIRA @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderJira")
+    JUMPCLOUD
+        @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderJumpCloud")
+    BAMBOOHR
+        @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderBambooHR")
 }
 
 enum AzureEnvironment

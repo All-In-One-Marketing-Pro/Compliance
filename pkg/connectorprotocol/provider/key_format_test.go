@@ -118,6 +118,15 @@ func TestAPIKeyFormatsAcceptAndReject(t *testing.T) {
 			rejected: []string{"keyid", keyTail, ":secret", "keyid:"},
 		},
 		{
+			provider: coredata.ConnectorProviderJira,
+			// Jira Cloud takes HTTP Basic with the Atlassian account email
+			// as the username and the API token as the password, so the key
+			// the form collects is the `email:token` pair. Nothing is
+			// asserted about either half beyond the separator.
+			accepted: []string{"you@company.com:" + keyTail, "user+tag@example.co.uk:token:with:colons"},
+			rejected: []string{"you@company.com", keyTail, ":token", "you@company.com:"},
+		},
+		{
 			provider: coredata.ConnectorProviderDatadog,
 			accepted: []string{"ddsat_" + keyTail, "ddpat_" + keyTail},
 			// An API key alone, or an application key (legacy or ddapp_),
