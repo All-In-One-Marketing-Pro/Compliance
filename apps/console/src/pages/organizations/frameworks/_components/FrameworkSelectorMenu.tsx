@@ -20,6 +20,7 @@
 
 import { CaretDownIcon, PlusIcon } from "@phosphor-icons/react";
 import { TwentyOneCFRPart11 } from "@probo/ui/src/Atoms/Frameworks/21CFRPart11";
+import { CanadaPrivacy } from "@probo/ui/src/Atoms/Frameworks/CanadaPrivacy";
 import { CCPA } from "@probo/ui/src/Atoms/Frameworks/CCPA";
 import { DORA } from "@probo/ui/src/Atoms/Frameworks/DORA";
 import { FERPA } from "@probo/ui/src/Atoms/Frameworks/FERPA";
@@ -50,6 +51,47 @@ interface BuiltinFramework {
 }
 
 const builtinFrameworks: BuiltinFramework[] = [
+  // Canadian privacy and marketing frameworks
+  {
+    id: "PIPEDA",
+    name: "PIPEDA",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "BC-PIPA",
+    name: "BC PIPA",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "Alberta-PIPA",
+    name: "Alberta PIPA",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "Quebec-Law-25",
+    name: "Québec Law 25",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "Ontario-PHIPA",
+    name: "Ontario PHIPA",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "CASL",
+    name: "CASL",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "CRTC-Telemarketing-DNCL",
+    name: "CRTC Telemarketing & DNCL",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
+  {
+    id: "Competition-Act-Marketing",
+    name: "Competition Act (Marketing)",
+    logo: className => <CanadaPrivacy className={className} />,
+  },
   {
     id: "ISO27001-2022",
     name: "ISO 27001 (2022)",

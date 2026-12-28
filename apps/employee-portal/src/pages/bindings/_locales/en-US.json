@@ -1,7 +1,7 @@
 {
   "bind": {
-    "title": "Connect Slack to Probo",
-    "description": "Link this Slack account to your Probo identity so Probot can help you.",
+    "title": "Connect Slack to Canada Compliance",
+    "description": "Link this Slack account to your Canada Compliance identity so Canada Compliancet can help you.",
     "breadcrumb": "Connect",
     "fields": {
       "tenant": "Workspace",
@@ -11,7 +11,7 @@
       "confirm": "Link Slack account"
     },
     "messages": {
-      "linked": "Your Slack account is now linked to Probo."
+      "linked": "Your Slack account is now linked to Canada Compliance."
     },
     "missingToken": {
       "title": "No confirmation link",
@@ -26,7 +26,7 @@
   "list": {
     "title": "Slack",
     "breadcrumb": "Slack",
-    "description": "Link your Slack account so Probot can help you from this organization.",
+    "description": "Link your Slack account so Canada Compliancet can help you from this organization.",
     "connectedDescription": "{{account}} · {{workspace}}",
     "providers": {
       "slack": "Slack"
@@ -51,7 +51,7 @@
     },
     "confirmations": {
       "unlinkTitle": "Unlink Slack account",
-      "unlink": "Unlink this Slack account? Probot will not be able to help you until you link again."
+      "unlink": "Unlink this Slack account? Canada Compliancet will not be able to help you until you link again."
     }
   }
 }

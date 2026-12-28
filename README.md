@@ -1,4 +1,9 @@
-# Probo
+# Canada Compliance
+
+**Canada Compliance** is a Canadian-built GRC platform for privacy and security readiness.
+It is a fork of the open-source [Probo](https://www.probo.com) platform (MIT), with the Canadian
+privacy and marketing frameworks built in: **PIPEDA, BC PIPA, Alberta PIPA, Québec Law 25,
+Ontario PHIPA, CASL, CRTC Telemarketing & DNCL, and the Competition Act (marketing)**.
 
 [![Docs](https://img.shields.io/badge/docs-probo.com%2Fdocs-blue)](https://www.probo.com/docs)
 [![License](https://img.shields.io/github/license/getprobo/probo)](LICENSE)
@@ -7,11 +12,11 @@
 
 **Open-source GRC platform for engineers.**
 
-Probo is a self-hostable governance, risk, and compliance (GRC) platform built for engineering and security teams. It covers the full GRC lifecycle: risk identification, control tracking, vendor risk, data privacy, access reviews, audit programs, and document approval workflows. Every entity is accessible through a web console, a CLI, a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) API, and a GraphQL API, so you can automate compliance work from code, scripts, or any LLM agent.
+Canada Compliance is a self-hostable governance, risk, and compliance (GRC) platform built for engineering and security teams. It covers the full GRC lifecycle: risk identification, control tracking, vendor risk, data privacy, access reviews, audit programs, and document approval workflows. Every entity is accessible through a web console, a CLI, a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) API, and a GraphQL API, so you can automate compliance work from code, scripts, or any LLM agent.
 
 📖 **Documentation: [probo.com/docs](https://www.probo.com/docs)**
 
-## Why Probo?
+## Why Canada Compliance?
 
 - **AI-native by design.** 270+ MCP tools expose every entity and operation. Any MCP-compatible LLM agent can read and write your GRC data, draft policies, run risk assessments, and generate evidence packs.
 - **Full GRC coverage.** Risk management, controls, vendor risk, data privacy (DPIA/TIA), access reviews, audit programs.
@@ -65,7 +70,7 @@ Run `prb help` or see the [CLI documentation](https://www.probo.com/docs/develop
 
 ### MCP API
 
-Probo exposes 270+ [MCP](https://modelcontextprotocol.io) tools covering every entity and operation in the platform. Any MCP-compatible LLM agent (Claude, Cursor, Continue, and others) can connect directly and interact with your compliance data.
+Canada Compliance exposes 270+ [MCP](https://modelcontextprotocol.io) tools covering every entity and operation in the platform. Any MCP-compatible LLM agent (Claude, Cursor, Continue, and others) can connect directly and interact with your compliance data.
 
 See the [MCP documentation](https://www.probo.com/docs/developers/api/mcp/overview) for setup guides per client. The full MCP specification is at [`pkg/server/api/mcp/v1/specification.yaml`](pkg/server/api/mcp/v1/specification.yaml).
 
@@ -148,4 +153,4 @@ The local stack runs [fakecloud](https://fakecloud.dev) so AWS workload identity
 
 ## License
 
-Probo is [MIT licensed](LICENSE).
+Canada Compliance is [MIT licensed](LICENSE).

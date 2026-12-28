@@ -31,11 +31,11 @@ export const ConfirmEmail = () => {
   return (
     <EmailLayout
       subject="Confirm your email address"
-      preview="Confirm your email address to finish setting up your Probo account."
+      preview="Confirm your email address to finish setting up your Canada Compliance account."
       brandMode="probo"
     >
       <Text className="pe-ink" style={bodyText}>
-        Confirm your email address to finish setting up your Probo account.
+        Confirm your email address to finish setting up your Canada Compliance account.
       </Text>
 
       <Section style={buttonContainer}>
@@ -45,7 +45,7 @@ export const ConfirmEmail = () => {
       </Section>
 
       <Text className="pe-muted" style={footerText}>
-        If you did not create a Probo account, you can safely ignore this email.
+        If you did not create a Canada Compliance account, you can safely ignore this email.
       </Text>
     </EmailLayout>
   );

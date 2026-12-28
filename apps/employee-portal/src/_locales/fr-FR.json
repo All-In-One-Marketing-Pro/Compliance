@@ -65,7 +65,7 @@
     "tagline": "Portail employé"
   },
   "consoleFooter": {
-    "proboConsole": "Console Probo"
+    "proboConsole": "Console Canada Compliance"
   },
   "userMenu": {
     "notifications": "Notifications",
@@ -177,7 +177,7 @@
       },
       "slack": {
         "title": "Slack",
-        "description": "Liez votre compte Slack pour que Probot puisse vous aider.",
+        "description": "Liez votre compte Slack pour que Canada Compliancet puisse vous aider.",
         "connected": "Slack connecté",
         "hint": "Exécutez <cmd>/probot login</cmd> dans Slack"
       }

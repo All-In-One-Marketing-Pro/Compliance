@@ -162,7 +162,7 @@ function PoweredBy() {
       <Link href="https://www.probo.com" className="pe-muted" style={poweredByLink}>
         <Img
           src="{{.PoweredByLogoURL}}"
-          alt="Probo"
+          alt="Canada Compliance"
           height="13"
           className="pe-muted pe-powered-logo"
           style={poweredByLogo}

@@ -105,10 +105,10 @@ func DefaultPresenterConfig(baseURL string) PresenterConfig {
 		APIBaseURL:                      baseURL, // always API base URL
 		BaseURL:                         baseURL, // can change to custom domain when needed
 		PoweredByLogoPath:               brand.StaticPath(brand.PoweredByLogo),
-		SenderCompanyName:               "Probo",
-		SenderCompanyWebsiteURL:         "https://www.probo.com",
+		SenderCompanyName:               "Canada Compliance",
+		SenderCompanyWebsiteURL:         "https://www.canadacompliance.ca",
 		SenderCompanyLogoPath:           brand.StaticPath(brand.SenderCompanyLogo),
-		SenderCompanyHeadquarterAddress: "Probo Inc · 490 Post St, STE 640, San Francisco, CA 94102, US",
+		SenderCompanyHeadquarterAddress: "Canada Compliance · Canada",
 	}
 }
 
@@ -129,7 +129,7 @@ func NewPresenter(baseURL string, fullName string) *Presenter {
 const (
 	subjectConfirmEmail                           = "Confirm your email address"
 	subjectPasswordReset                          = "Reset your password"
-	subjectInvitation                             = "Invitation to join %s on Probo"
+	subjectInvitation                             = "Invitation to join %s on Canada Compliance"
 	subjectDocumentApproval                       = "%s: compliance documents awaiting your approval"
 	subjectDocumentSigning                        = "%s: compliance documents to review and sign"
 	subjectTaskAssigned                           = "%s: compliance tasks assigned to you"
@@ -219,7 +219,7 @@ func (p *Presenter) getCommonVariables() (*CommonVariables, error) {
 		SenderCompanyWebsiteURL:         p.config.SenderCompanyWebsiteURL,
 		SenderCompanyLogoURL:            senderCompanyLogoURL,
 		SenderCompanyHeadquarterAddress: p.config.SenderCompanyHeadquarterAddress,
-		ShowPoweredBy:                   p.config.SenderCompanyName != "Probo",
+		ShowPoweredBy:                   p.config.SenderCompanyName != "Canada Compliance",
 		RecipientFullName:               p.RecipientFullName,
 	}, nil
 }

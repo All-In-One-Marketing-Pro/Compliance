@@ -31,11 +31,11 @@ export const PasswordReset = () => {
   return (
     <EmailLayout
       subject="Reset your password"
-      preview="Use this link to reset your Probo account password."
+      preview="Use this link to reset your Canada Compliance account password."
       brandMode="probo"
     >
       <Text className="pe-ink" style={bodyText}>
-        We received a request to reset the password for your Probo account.
+        We received a request to reset the password for your Canada Compliance account.
       </Text>
 
       <Section style={buttonContainer}>

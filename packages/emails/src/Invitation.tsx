@@ -30,14 +30,14 @@ import EmailLayout, {
 export const Invitation = () => {
   return (
     <EmailLayout
-      subject={'Invitation to join {{.OrganizationName}} on Probo'}
-      preview={'Activate your {{.OrganizationName}} employee portal access on Probo.'}
+      subject={'Invitation to join {{.OrganizationName}} on Canada Compliance'}
+      preview={'Activate your {{.OrganizationName}} employee portal access on Canada Compliance.'}
       brandMode="organization"
       contextEyebrow="Employee Portal"
       showSecurityHelp
     >
       <Text className="pe-ink" style={bodyText}>
-        {'{{.OrganizationName}} invited you to its employee portal on Probo to review company policies and assigned tasks.'}
+        {'{{.OrganizationName}} invited you to its employee portal on Canada Compliance to review company policies and assigned tasks.'}
       </Text>
 
       <Section style={buttonContainer}>

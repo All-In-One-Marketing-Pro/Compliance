@@ -1,0 +1,66 @@
+{
+  "id": "BC-PIPA",
+  "name": "BC PIPA",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "13, 16, 19",
+      "name": "Employee information",
+      "description": "For employee data handled without consent under employment provisions, verify reasonable employment purposes and advance notice as required. Review monitoring, payroll, contractor access and departures separately.\n\nEvidence to keep\nA sample notice delivered before monitoring begins, with a written need for each data field and an access list.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "14–18",
+      "name": "Restrict use and disclosure",
+      "description": "Check each CRM export, analytics destination and client handoff against the authorized purpose and a reasonable need. Retain proof of consent or the applicable exception. Review vendor restrictions.\n\nEvidence to keep\nA disclosure log matching sample exports to their approved recipients, purposes and contract terms.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "23–32",
+      "name": "Access and correction requests",
+      "description": "Verify identity and route written requests to the responsible organization. Track the ordinary 30-day response clock using BC PIPA’s definition of day, which excludes Saturdays and holidays. Document extensions, redactions, corrections and review rights.\n\nEvidence to keep\nA redacted access or correction case with receipt date, BC deadline calculation, search results, response and any extension notice.\n\nCA-04 · Handle access, correction and complaints\nPrivacy lead · On receipt of a request or complaint. Track the legal deadline separately. Review evidence monthly and test quarterly.\n\nReview task · Exercise Canadian privacy requests and breach decisions\nUse a fictional access request and breach. Verify identity, deadlines, response decisions, risk thresholds, required recipients and retention of the incident log. Keep the exercise internal.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "33–34",
+      "name": "Accuracy and reasonable security",
+      "description": "Verify data before decisions or disclosure to another organization. Test client separation, permissions and safe disposal. Record and investigate exposure and assess applicable contractual or other notification duties.\n\nEvidence to keep\nA sample accuracy check, client isolation test and response record for a simulated misdirected disclosure.\n\nDAT-01 · Protect lead data and separate client workspaces\nSystem administrator · Monthly and when a data route changes. Review evidence monthly and test quarterly.\n\nReview task · Test lead routing and client data separation\nUse a synthetic lead. Verify it reaches the intended account, a second account cannot open it and the test data is removed. Record any access exceptions.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "35",
+      "name": "Decision records and secure disposal",
+      "description": "Retain information used for a directly affecting decision for at least one year after use. Destroy or de-identify records once their purposes end and legal and business needs no longer require retention. Save disposition records.\n\nEvidence to keep\nA decision date, retention hold, release date and proof that disposal occurred only after all applicable holds ended.\n\nCA-03 · Verify accuracy, retention and disposal\nData steward · When a record changes or reaches its retention limit. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4–5",
+      "name": "Privacy accountability and complaints",
+      "description": "Identify the person responsible for BC privacy compliance. Make contact details available on request. Document privacy practices and how complaints are received, investigated and resolved. Record federal or sector exclusions.\n\nEvidence to keep\nThe responsibility record, privacy procedures, contact route and result of a test complaint.\n\nCA-01 · Review privacy roles, notices and client scope\nPrivacy lead · At onboarding and whenever the client, vendor, purpose or jurisdiction changes. Review evidence monthly and test quarterly.\n\nReview task · Confirm Canadian privacy scope and publish the right contacts\nConfirm who controls each flow, the applicable laws and any exclusions. Review the notices, training and processor terms. Obtain sign-off on unresolved questions before launch.\n\nWhen starting a project\nBritish Columbia’s Personal Information Protection Act. Review private-sector collection, employee information, consent, access, safeguards and retention. Confirm federal and sector exclusions for each project. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "6–11",
+      "name": "Consent, notice and reasonable collection",
+      "description": "Review collection notices for purpose and a contact for questions. Limit collection to reasonable purposes. Document consent or a statutory exception, explain withdrawal consequences and test withdrawal with a synthetic lead.\n\nEvidence to keep\nA copy of the collection notice, a redacted consent record or legal basis, and a successful withdrawal test.\n\nCA-02 · Test collection, consent and tracking choices\nWeb and CRM lead · Before a form, tracking tag, integration or use changes. Review evidence monthly and test quarterly.\n\nReview task · Test lead consent, corrections and secure disposal\nRun a synthetic lead through the form and connected systems. Record choices and verify withdrawal. Trace a correction, check applicable holds and confirm secure disposal.\n\nOfficial reference\nhttps://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "4–5, 6–8, 34",
+      "name": "Cross-border service providers and safeguards",
+      "description": "BC PIPA has no standalone cross-border disclosure section (unlike Alberta s.13.1). Satisfy cross-border service-provider obligations through: designating a privacy officer and written policies (ss.4–5); identifying purposes and giving collection/disclosure notice with valid consent where required (ss.6–8, 10); using reasonable security arrangements and written contracts with providers who may store or process personal information outside BC/Canada (s.34); and disclosing service providers in your privacy policy per OIPC BC guidance. Review providers' locations and contractual safeguards before granting access, and document the risk decision.",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}

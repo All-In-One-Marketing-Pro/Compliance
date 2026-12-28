@@ -1,0 +1,38 @@
+{
+  "id": "CRTC-Telemarketing-DNCL",
+  "name": "CRTC Telemarketing & DNCL",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "Part II",
+      "name": "National Do Not Call List checks",
+      "description": "Check registration for the telemarketer and client, including when calls are exempt from National DNCL screening. For non-exempt campaigns verify subscriptions for the area codes and screen against a National DNCL copy no more than 31 days old. Document exemptions.\n\nEvidence to keep\nRegistration and subscription records as applicable, area codes, the date of the list used, results of a screening test and any exemption rationale.\n\nCA-08 · Review calling lists, scripts and opt-outs\nCalling team lead · Before changing an outbound campaign, list or dialler. Review evidence monthly and test quarterly.\n\nReview task · Verify CASL opt-outs and telemarketing suppression\nUse a test list to verify exclusions, time zones, caller identity and internal suppression. Check automated-call consent and assess CASL separately for email or SMS. Do not call live prospects.\n\nWhen starting a project\nCRTC Unsolicited Telecommunications Rules. Review outbound solicitation, National Do Not Call List screening, internal suppression, calling hours and automated calls. Check exemptions for each campaign. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/phone/telemarketing/tobligations/rules-regles.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "Part III-A",
+      "name": "Internal do-not-call requests",
+      "description": "Accept opt-outs during calls and suppress promptly. Add numbers to the relevant internal lists within 14 days and retain them for 3 years and 14 days. Test suppression after reimport, including where a National DNCL exemption applies.\n\nEvidence to keep\nA synthetic opt-out timestamp, a suppression entry with retention dates, and the blocked result after a reimport or list replacement.\n\nCA-08 · Review calling lists, scripts and opt-outs\nCalling team lead · Before changing an outbound campaign, list or dialler. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/phone/telemarketing/tobligations/rules-regles.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "Part III-B",
+      "name": "Script, caller ID and local hours",
+      "description": "Verify caller and client identification, reachable contact details and caller ID. Check recipient local time against weekday 9 am–9:30 pm and weekend 10 am–6 pm limits and any stricter applicable provincial restrictions.\n\nEvidence to keep\nAn approved opening script, a caller ID check and boundary tests in the recipient’s time zone including any stricter local restrictions.\n\nCA-08 · Review calling lists, scripts and opt-outs\nCalling team lead · Before changing an outbound campaign, list or dialler. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/phone/telemarketing/tobligations/rules-regles.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "Part IV",
+      "name": "Automated solicitation calls",
+      "description": "Before using automatic dialing–announcing devices for solicitation, verify prior express consent for the specific number and caller. Include calls placing recipients on hold. Save authorization and a reviewed script.\n\nEvidence to keep\nA caller-specific consent record for the test number, approved recording and evidence that unapproved numbers cannot enter the automated campaign.\n\nCA-08 · Review calling lists, scripts and opt-outs\nCalling team lead · Before changing an outbound campaign, list or dialler. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://crtc.gc.ca/eng/phone/telemarketing/tobligations/rules-regles.htm",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}

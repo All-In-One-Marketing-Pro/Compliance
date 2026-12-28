@@ -1,0 +1,38 @@
+{
+  "id": "Ontario-PHIPA",
+  "name": "Ontario PHIPA",
+  "logo": {
+    "light": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#141e12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>",
+    "dark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 5L49 11V28C49 40.5 40.5 49.5 30 54 19.5 49.5 11 40.5 11 28V11Z\"/><path d=\"M30 16l1.6 4.4 4.6-1.6-2 4 3.6 1.2-2.4 2.8 4 2.6-4.8 1 .6 2.8-3.4-1 .4 3.8h-3.2l.4-3.8-3.4 1 .6-2.8-4.8-1 4-2.6-2.4-2.8 3.6-1.2-2-4 4.6 1.6z\"/></svg>"
+  },
+  "controls": [
+    {
+      "id": "10, 17",
+      "name": "Confirm clinic role and authorization",
+      "description": "Determine whether a clinic is a health information custodian and whether the provider is an agent or service provider. Record permitted duties, access limits, client instructions and the contact for rights requests. Apply only to covered workflows.\n\nEvidence to keep\nA role assessment, clinic instructions, a permissions list and the clinic contact responsible for individual requests.\n\nCA-07 · Check clinic authorization and health data handling\nClinic liaison · Before a clinic engagement or change in health data handling. Review evidence monthly and test quarterly.\n\nReview task · Check Ontario clinic permissions and marketing safeguards\nTest a fictional booking. Verify written permissions, the escalation route and marketing consent. Confirm analytics, AI and advertising tools receive no identifying health details.\n\nWhen starting a project\nOntario’s Personal Health Information Protection Act, 2004. Confirm the clinic’s role and who handles personal health information. Check authorized access, marketing consent, safeguards and breach escalation. Assign a local owner and due dates. The review schedule is an internal recommendation. Follow applicable deadlines and record any exclusions.\n\nOfficial reference\nhttps://www.ontario.ca/laws/statute/04p03",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "12–13, 30",
+      "name": "Protect and minimize health information",
+      "description": "Test permissions and transfers with synthetic records. Limit data to what is necessary and protect storage, transfers, retention and disposal. Keep identifiable booking details out of ad pixels, AI prompts and shared analytics.\n\nEvidence to keep\nAn isolated booking test showing the record destination, authorized users and fields passed to analytics. Use fictitious information throughout.\n\nCA-07 · Check clinic authorization and health data handling\nClinic liaison · Before a clinic engagement or change in health data handling. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.ontario.ca/laws/statute/04p03",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "12, 17(3)",
+      "name": "Escalate incidents to the custodian",
+      "description": "As an agent, notify the custodian at the first reasonable opportunity of theft, loss or unauthorized use or disclosure. Document containment and escalation. Support the custodian’s individual and regulator notices as applicable.\n\nEvidence to keep\nA simulated incident timeline, a draft escalation to the custodian and a record of who handles further notifications.\n\nCA-05 · Assess breach notices and maintain incident records\nIncident lead · As soon as an incident is suspected. Do not wait for a scheduled review. Review evidence monthly and test quarterly.\n\nReview task · Exercise Canadian privacy requests and breach decisions\nUse a fictional incident. Document who controls the data, who must be alerted, whether notice is triggered and when to act. Check the client escalation route and retention period. Do not send real notices during the exercise.\n\nOfficial reference\nhttps://www.ipc.on.ca/en/health-organizations/responding-to-a-privacy-breach",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    },
+    {
+      "id": "18, 33",
+      "name": "Require express consent for marketing",
+      "description": "Before a custodian uses, collects or discloses personal health information for marketing or market research, verify express consent and applicable restrictions. Check withdrawal. Assess CASL separately for electronic outreach.\n\nEvidence to keep\nA separate express marketing consent record, a record of what it covers and a withdrawal test that stops campaigns without affecting care communications.\n\nCA-07 · Check clinic authorization and health data handling\nClinic liaison · Before a clinic engagement or change in health data handling. Review evidence monthly and test quarterly.\n\nOfficial reference\nhttps://www.ipc.on.ca/en/health-individuals/consent-and-your-personal-health-information",
+      "best_practice": false,
+      "maturity_level": "INITIAL"
+    }
+  ]
+}
