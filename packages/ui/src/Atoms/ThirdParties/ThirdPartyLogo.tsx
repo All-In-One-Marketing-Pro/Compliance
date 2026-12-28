@@ -28,6 +28,7 @@ import { Authentik } from "./Authentik";
 import { AWS } from "./AWS";
 import { Azure } from "./Azure";
 import { BambooHR } from "./BambooHR";
+import { Buildkite } from "./Buildkite";
 import { BetterStack } from "./BetterStack";
 import { Bitbucket } from "./Bitbucket";
 import { Bitwarden } from "./Bitwarden";
@@ -49,6 +50,8 @@ import { Dotfile } from "./Dotfile";
 import { ElasticCloud } from "./ElasticCloud";
 import { ElevenLabs } from "./ElevenLabs";
 import { Figma } from "./Figma";
+import { Freshdesk } from "./Freshdesk";
+import { Freshservice } from "./Freshservice";
 import { Front } from "./Front";
 import { GCP } from "./GCP";
 import { GitHub } from "./GitHub";
@@ -62,6 +65,7 @@ import { IncidentIO } from "./IncidentIO";
 import { Intercom } from "./Intercom";
 import { Jira } from "./Jira";
 import { JumpCloud } from "./JumpCloud";
+import { KnowBe4 } from "./KnowBe4";
 import { Langfuse } from "./Langfuse";
 import { Linear } from "./Linear";
 import { Mercury } from "./Mercury";
@@ -98,6 +102,7 @@ import { Square } from "./Square";
 import { Supabase } from "./Supabase";
 import { Tailscale } from "./Tailscale";
 import { Tally } from "./Tally";
+import { TerraformCloud } from "./TerraformCloud";
 import { Twingate } from "./Twingate";
 import { UniFi } from "./UniFi";
 import { UpCloud } from "./UpCloud";
@@ -114,6 +119,7 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   ATTIO: Attio,
   AUTHENTIK: Authentik,
   BAMBOOHR: BambooHR,
+  BUILDKITE: Buildkite,
   BETTER_STACK: BetterStack,
   BITBUCKET: Bitbucket,
   BITWARDEN: Bitwarden,
@@ -135,6 +141,8 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   ELASTIC_CLOUD: ElasticCloud,
   ELEVENLABS: ElevenLabs,
   FIGMA: Figma,
+  FRESHDESK: Freshdesk,
+  FRESHSERVICE: Freshservice,
   FRONT: Front,
   GCP: GCP,
   GITHUB: GitHub,
@@ -149,6 +157,7 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   INTERCOM: Intercom,
   JIRA: Jira,
   JUMPCLOUD: JumpCloud,
+  KNOWBE4: KnowBe4,
   LANGFUSE: Langfuse,
   LINEAR: Linear,
   LINEAR_SYNC: Linear,
@@ -189,6 +198,7 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   SUPABASE: Supabase,
   TAILSCALE: Tailscale,
   TALLY: Tally,
+  TERRAFORM_CLOUD: TerraformCloud,
   TWINGATE: Twingate,
   UNIFI: UniFi,
   UPCLOUD: UpCloud,
