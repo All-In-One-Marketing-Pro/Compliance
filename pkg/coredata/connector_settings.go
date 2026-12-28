@@ -106,6 +106,26 @@ type (
 		Organization string `json:"organization"`
 	}
 
+	AzureDevOpsConnectorSettings struct {
+		Organization string `json:"organization"`
+	}
+
+	ConfluenceConnectorSettings struct {
+		SiteURL string `json:"site_url"`
+	}
+
+	OneLoginConnectorSettings struct {
+		Region string `json:"region,omitempty"`
+	}
+
+	SplunkConnectorSettings struct {
+		BaseURL string `json:"base_url"`
+	}
+
+	QualysConnectorSettings struct {
+		BaseURL string `json:"base_url"`
+	}
+
 	OnePasswordUsersAPISettings struct {
 		AccountID string `json:"account_id"`
 		Region    string `json:"region"`

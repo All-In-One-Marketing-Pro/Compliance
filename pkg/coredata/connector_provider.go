@@ -121,6 +121,15 @@ const (
 	ConnectorProviderKnowBe4         ConnectorProvider = "KNOWBE4"
 	ConnectorProviderBuildkite       ConnectorProvider = "BUILDKITE"
 	ConnectorProviderTerraformCloud  ConnectorProvider = "TERRAFORM_CLOUD"
+	ConnectorProviderHiBob           ConnectorProvider = "HIBOB"
+	ConnectorProviderAzureDevOps     ConnectorProvider = "AZURE_DEVOPS"
+	ConnectorProviderSnyk            ConnectorProvider = "SNYK"
+	ConnectorProviderConfluence      ConnectorProvider = "CONFLUENCE"
+	ConnectorProviderDeel            ConnectorProvider = "DEEL"
+	ConnectorProviderPipedrive       ConnectorProvider = "PIPEDRIVE"
+	ConnectorProviderOneLogin        ConnectorProvider = "ONELOGIN"
+	ConnectorProviderSplunk          ConnectorProvider = "SPLUNK"
+	ConnectorProviderQualys          ConnectorProvider = "QUALYS"
 )
 
 var (
@@ -220,6 +229,15 @@ func ConnectorProviders() []ConnectorProvider {
 		ConnectorProviderKnowBe4,
 		ConnectorProviderBuildkite,
 		ConnectorProviderTerraformCloud,
+		ConnectorProviderHiBob,
+		ConnectorProviderAzureDevOps,
+		ConnectorProviderSnyk,
+		ConnectorProviderConfluence,
+		ConnectorProviderDeel,
+		ConnectorProviderPipedrive,
+		ConnectorProviderOneLogin,
+		ConnectorProviderSplunk,
+		ConnectorProviderQualys,
 	}
 }
 
@@ -315,7 +333,16 @@ func (v ConnectorProvider) IsValid() bool {
 		ConnectorProviderFreshservice,
 		ConnectorProviderKnowBe4,
 		ConnectorProviderBuildkite,
-		ConnectorProviderTerraformCloud:
+		ConnectorProviderTerraformCloud,
+		ConnectorProviderHiBob,
+		ConnectorProviderAzureDevOps,
+		ConnectorProviderSnyk,
+		ConnectorProviderConfluence,
+		ConnectorProviderDeel,
+		ConnectorProviderPipedrive,
+		ConnectorProviderOneLogin,
+		ConnectorProviderSplunk,
+		ConnectorProviderQualys:
 		return true
 	}
 

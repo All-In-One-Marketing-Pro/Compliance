@@ -167,6 +167,28 @@ enum ConnectorProvider
         @goEnum(
             value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderTerraformCloud"
         )
+
+    HIBOB @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderHiBob")
+    AZURE_DEVOPS
+        @goEnum(
+            value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderAzureDevOps"
+        )
+    SNYK @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderSnyk")
+    CONFLUENCE
+        @goEnum(
+            value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderConfluence"
+        )
+    DEEL @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderDeel")
+    PIPEDRIVE
+        @goEnum(
+            value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderPipedrive"
+        )
+    ONELOGIN
+        @goEnum(
+            value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderOneLogin"
+        )
+    SPLUNK @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderSplunk")
+    QUALYS @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderQualys")
 }
 
 enum AzureEnvironment
