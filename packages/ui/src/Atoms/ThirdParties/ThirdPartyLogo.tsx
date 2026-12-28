@@ -27,6 +27,7 @@ import { Attio } from "./Attio";
 import { Authentik } from "./Authentik";
 import { AWS } from "./AWS";
 import { Azure } from "./Azure";
+import { AzureDevOps } from "./AzureDevOps";
 import { BambooHR } from "./BambooHR";
 import { Buildkite } from "./Buildkite";
 import { BetterStack } from "./BetterStack";
@@ -40,11 +41,13 @@ import { Clerk } from "./Clerk";
 import { ClickHouse } from "./ClickHouse";
 import { ClickUp } from "./ClickUp";
 import { Cloudflare } from "./Cloudflare";
+import { Confluence } from "./Confluence";
 import { Crisp } from "./Crisp";
 import { Cursor } from "./Cursor";
 import { Datadog } from "./Datadog";
 import { Daytona } from "./Daytona";
 import { Deepgram } from "./Deepgram";
+import { Deel } from "./Deel";
 import { DocuSign } from "./DocuSign";
 import { Dotfile } from "./Dotfile";
 import { ElasticCloud } from "./ElasticCloud";
@@ -60,6 +63,7 @@ import { Google } from "./Google";
 import { GoogleAnalytics } from "./GoogleAnalytics";
 import { Grafana } from "./Grafana";
 import { Heroku } from "./Heroku";
+import { HiBob } from "./HiBob";
 import { HubSpot } from "./HubSpot";
 import { IncidentIO } from "./IncidentIO";
 import { Intercom } from "./Intercom";
@@ -81,13 +85,16 @@ import { Nuki } from "./Nuki";
 import { Okta } from "./Okta";
 import { OnePassword } from "./OnePassword";
 import { OpenAI } from "./OpenAI";
+import { OneLogin } from "./OneLogin";
 import { OpenRouter } from "./OpenRouter";
 import { OVHcloud } from "./OVHcloud";
 import { PagerDuty } from "./PagerDuty";
 import { PlanetScale } from "./PlanetScale";
+import { Pipedrive } from "./Pipedrive";
 import { PostHog } from "./PostHog";
 import { Pylon } from "./Pylon";
 import { Qovery } from "./Qovery";
+import { Qualys } from "./Qualys";
 import { Railway } from "./Railway";
 import { Render } from "./Render";
 import { Resend } from "./Resend";
@@ -98,6 +105,8 @@ import { SendGrid } from "./SendGrid";
 import { Sentry } from "./Sentry";
 import { SigNoz } from "./SigNoz";
 import { Slack } from "./Slack";
+import { Snyk } from "./Snyk";
+import { Splunk } from "./Splunk";
 import { Square } from "./Square";
 import { Supabase } from "./Supabase";
 import { Tailscale } from "./Tailscale";
@@ -118,6 +127,7 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   ASANA: Asana,
   ATTIO: Attio,
   AUTHENTIK: Authentik,
+  AZURE_DEVOPS: AzureDevOps,
   BAMBOOHR: BambooHR,
   BUILDKITE: Buildkite,
   BETTER_STACK: BetterStack,
@@ -131,11 +141,13 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   CLICKHOUSE: ClickHouse,
   CLICKUP: ClickUp,
   CLOUDFLARE: Cloudflare,
+  CONFLUENCE: Confluence,
   CRISP: Crisp,
   CURSOR: Cursor,
   DATADOG: Datadog,
   DAYTONA: Daytona,
   DEEPGRAM: Deepgram,
+  DEEL: Deel,
   DOCUSIGN: DocuSign,
   DOTFILE: Dotfile,
   ELASTIC_CLOUD: ElasticCloud,
@@ -152,6 +164,7 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   GOOGLE_WORKSPACE: Google,
   GRAFANA: Grafana,
   HEROKU: Heroku,
+  HIBOB: HiBob,
   HUBSPOT: HubSpot,
   INCIDENT_IO: IncidentIO,
   INTERCOM: Intercom,
@@ -176,14 +189,17 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   ONE_PASSWORD: OnePassword,
   ONEPASSWORD: OnePassword,
   OPENAI: OpenAI,
+  ONELOGIN: OneLogin,
   OPENROUTER: OpenRouter,
   OVHCLOUD: OVHcloud,
   OVHCLOUD_US: OVHcloud,
   PAGERDUTY: PagerDuty,
   PLANETSCALE: PlanetScale,
+  PIPEDRIVE: Pipedrive,
   POSTHOG: PostHog,
   PYLON: Pylon,
   QOVERY: Qovery,
+  QUALYS: Qualys,
   RAILWAY: Railway,
   RENDER: Render,
   RESEND: Resend,
@@ -194,6 +210,8 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   SENTRY: Sentry,
   SIGNOZ: SigNoz,
   SLACK: Slack,
+  SNYK: Snyk,
+  SPLUNK: Splunk,
   SQUARE: Square,
   SUPABASE: Supabase,
   TAILSCALE: Tailscale,

@@ -127,6 +127,26 @@ func TestAPIKeyFormatsAcceptAndReject(t *testing.T) {
 			rejected: []string{"you@company.com", keyTail, ":token", "you@company.com:"},
 		},
 		{
+			provider: coredata.ConnectorProviderHiBob,
+			accepted: []string{"service-user-id:" + keyTail},
+			rejected: []string{"service-user-id", keyTail, ":token", "service-user-id:"},
+		},
+		{
+			provider: coredata.ConnectorProviderAzureDevOps,
+			accepted: []string{"pat:" + keyTail},
+			rejected: []string{"pat", keyTail, ":token", "pat:"},
+		},
+		{
+			provider: coredata.ConnectorProviderConfluence,
+			accepted: []string{"you@company.com:" + keyTail},
+			rejected: []string{"you@company.com", keyTail, ":token", "you@company.com:"},
+		},
+		{
+			provider: coredata.ConnectorProviderQualys,
+			accepted: []string{"username:" + keyTail},
+			rejected: []string{"username", keyTail, ":password", "username:"},
+		},
+		{
 			provider: coredata.ConnectorProviderDatadog,
 			accepted: []string{"ddsat_" + keyTail, "ddpat_" + keyTail},
 			// An API key alone, or an application key (legacy or ddapp_),
