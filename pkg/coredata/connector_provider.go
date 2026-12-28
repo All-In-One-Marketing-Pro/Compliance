@@ -113,6 +113,9 @@ const (
 	ConnectorProviderDaytona         ConnectorProvider = "DAYTONA"
 	ConnectorProviderUniFi           ConnectorProvider = "UNIFI"
 	ConnectorProviderBitwarden       ConnectorProvider = "BITWARDEN"
+	ConnectorProviderJira            ConnectorProvider = "JIRA"
+	ConnectorProviderJumpCloud       ConnectorProvider = "JUMPCLOUD"
+	ConnectorProviderBambooHR        ConnectorProvider = "BAMBOOHR"
 )
 
 var (
@@ -204,6 +207,9 @@ func ConnectorProviders() []ConnectorProvider {
 		ConnectorProviderDaytona,
 		ConnectorProviderUniFi,
 		ConnectorProviderBitwarden,
+		ConnectorProviderJira,
+		ConnectorProviderJumpCloud,
+		ConnectorProviderBambooHR,
 	}
 }
 
@@ -291,7 +297,10 @@ func (v ConnectorProvider) IsValid() bool {
 		ConnectorProviderElasticCloud,
 		ConnectorProviderDaytona,
 		ConnectorProviderUniFi,
-		ConnectorProviderBitwarden:
+		ConnectorProviderBitwarden,
+		ConnectorProviderJira,
+		ConnectorProviderJumpCloud,
+		ConnectorProviderBambooHR:
 		return true
 	}
 

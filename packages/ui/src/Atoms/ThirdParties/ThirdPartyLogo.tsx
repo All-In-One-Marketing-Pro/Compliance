@@ -27,6 +27,7 @@ import { Attio } from "./Attio";
 import { Authentik } from "./Authentik";
 import { AWS } from "./AWS";
 import { Azure } from "./Azure";
+import { BambooHR } from "./BambooHR";
 import { BetterStack } from "./BetterStack";
 import { Bitbucket } from "./Bitbucket";
 import { Bitwarden } from "./Bitwarden";
@@ -59,6 +60,8 @@ import { Heroku } from "./Heroku";
 import { HubSpot } from "./HubSpot";
 import { IncidentIO } from "./IncidentIO";
 import { Intercom } from "./Intercom";
+import { Jira } from "./Jira";
+import { JumpCloud } from "./JumpCloud";
 import { Langfuse } from "./Langfuse";
 import { Linear } from "./Linear";
 import { Mercury } from "./Mercury";
@@ -110,6 +113,7 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   ASANA: Asana,
   ATTIO: Attio,
   AUTHENTIK: Authentik,
+  BAMBOOHR: BambooHR,
   BETTER_STACK: BetterStack,
   BITBUCKET: Bitbucket,
   BITWARDEN: Bitwarden,
@@ -143,6 +147,8 @@ const thirdParties: Record<string, FC<ComponentProps<"svg">>> = {
   HUBSPOT: HubSpot,
   INCIDENT_IO: IncidentIO,
   INTERCOM: Intercom,
+  JIRA: Jira,
+  JUMPCLOUD: JumpCloud,
   LANGFUSE: Langfuse,
   LINEAR: Linear,
   LINEAR_SYNC: Linear,

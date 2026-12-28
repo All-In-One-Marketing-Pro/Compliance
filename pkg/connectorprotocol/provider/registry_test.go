@@ -179,6 +179,8 @@ func TestEveryCredentialPathLinksItsPage(t *testing.T) {
 	pageless := map[coredata.ConnectorProvider]string{
 		coredata.ConnectorProviderAttio:      "the page sits under the workspace slug, which the form does not ask for",
 		coredata.ConnectorProviderBitwarden:  "the page sits under the organization id, and the host follows the region",
+		coredata.ConnectorProviderBambooHR:   "the API keys page sits in the per-user menu at the company's own host (https://<companyDomain>.bamboohr.com), with no stable path to link",
+		coredata.ConnectorProviderJumpCloud:  "API keys are generated from the profile menu in the console (My API Key), which has no deep link",
 		coredata.ConnectorProviderClickHouse: "the page sits under the organization id, which is only discovered after connect",
 		coredata.ConnectorProviderDatadog:    "the host follows the site, which is not a URL",
 		coredata.ConnectorProviderDeepgram:   "keys are per project, and the project id is only discovered after connect",

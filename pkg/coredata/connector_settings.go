@@ -78,6 +78,14 @@ type (
 		Organization string `json:"organization"`
 	}
 
+	JiraConnectorSettings struct {
+		SiteURL string `json:"site_url"`
+	}
+
+	BambooHRConnectorSettings struct {
+		CompanyDomain string `json:"company_domain"`
+	}
+
 	OnePasswordUsersAPISettings struct {
 		AccountID string `json:"account_id"`
 		Region    string `json:"region"`
