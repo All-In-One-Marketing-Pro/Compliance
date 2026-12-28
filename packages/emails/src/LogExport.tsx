@@ -30,11 +30,11 @@ export const LogExport = () => {
   return (
     <EmailLayout
       subject={'{{.Subject}}'}
-      preview={'Your Probo {{.ExportLabel}} export finished generating and is ready to download.'}
+      preview={'Your Canada Compliance {{.ExportLabel}} export finished generating and is ready to download.'}
       brandMode="probo"
     >
       <Text className="pe-ink" style={bodyText}>
-        {'Your Probo {{.ExportLabel}} export finished generating and is ready to download.'}
+        {'Your Canada Compliance {{.ExportLabel}} export finished generating and is ready to download.'}
       </Text>
 
       <Section style={buttonContainer}>

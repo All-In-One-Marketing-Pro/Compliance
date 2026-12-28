@@ -47,7 +47,7 @@ export function PoweredBy({ label = "Powered by", href = "https://www.probo.com/
         <Text size={1} color="neutral">
           {label}
         </Text>
-        <a href={href} target="_blank" rel="noopener noreferrer" aria-label="Probo">
+        <a href={href} target="_blank" rel="noopener noreferrer" aria-label="Canada Compliance">
           <ProboLogo className={slots.logo()} aria-hidden />
         </a>
       </div>

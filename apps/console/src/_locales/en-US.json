@@ -1197,7 +1197,7 @@
     },
     "messages": { "created": "Account created successfully" },
     "errors": { "failed": "Sign up failed" },
-    "unavailable": { "title": "Registration unavailable", "description": "New account registration is currently disabled. Please contact your administrator or reach out to Probo for assistance." },
+    "unavailable": { "title": "Registration unavailable", "description": "New account registration is currently disabled. Please contact your administrator or reach out to Canada Compliance for assistance." },
     "fields": { "fullName": "Full Name", "fullNamePlaceholder": "John Doe", "email": "Email", "emailPlaceholder": "name@example.com", "password": "Password" },
     "actions": { "backToLogin": "Back to login", "creating": "Creating account...", "signUpWithEmail": "Sign up with email", "logIn": "Log in here", "resend": "Resend confirmation email" }
   },
@@ -1232,7 +1232,7 @@
     "title": "Sign in to your account",
     "authorize": { "title": "Sign in to continue", "titleWithClient": "Sign in to {{name}}", "description": "Use your email or a connected account to continue" },
     "or": "Or",
-    "newToProbo": "New to Probo?",
+    "newToProbo": "New to Canada Compliance?",
     "actions": { "usePassword": "Use a password", "createAccount": "Create account" }
   },
   "oidcButton": { "signInWith": "Sign in with {{provider}}" },
@@ -1281,7 +1281,7 @@
     "pageTitle": "New OAuth token",
     "breadcrumb": "New Token",
     "title": "New OAuth token",
-    "description": "Create a bearer token with scoped access to the Probo API.",
+    "description": "Create a bearer token with scoped access to the Canada Compliance API.",
     "messages": { "created": "OAuth token created successfully." },
     "errors": { "create": "Failed to create OAuth token" },
     "fields": { "name": "Name", "expiration": "Expiration", "scopes": "Scopes" },
@@ -1500,7 +1500,7 @@
     "searchPlaceholder": "Search users...",
     "contract": { "range": "{{start}} – {{end}}", "empty": "—" },
     "created": "Created {{date}}",
-    "filters": { "allStatuses": "All statuses", "status": "Status", "pending": "Pending", "active": "Active", "deactivated": "Deactivated", "allRoles": "All roles", "allTypes": "All user types", "role": "Probo role", "type": "User type" }
+    "filters": { "allStatuses": "All statuses", "status": "Status", "pending": "Pending", "active": "Active", "deactivated": "Deactivated", "allRoles": "All roles", "allTypes": "All user types", "role": "Canada Compliance role", "type": "User type" }
   },
   "userListItem": {
     "messages": { "invitationSent": "Invitation sent successfully", "deactivated": "User deactivated successfully", "removed": "User removed successfully", "roleUpdated": "Role updated" },
@@ -1515,7 +1515,7 @@
     "fields": {
       "fullName": "Full name",
       "emailAddress": "Email address",
-      "role": "Probo role",
+      "role": "Canada Compliance role",
       "type": "User type",
       "position": "Position",
       "positionPlaceholder": "e.g. CEO, CFO, etc.",
@@ -1578,12 +1578,12 @@
   "slackBotSettingsPage": {
     "title": "SlackBot",
     "connectionTitle": "Slack",
-    "emptyDescription": "Install the Probo Slack app to receive notifications",
-    "installed": "The Probo Slack app is installed",
+    "emptyDescription": "Install the Canada Compliance Slack app to receive notifications",
+    "installed": "The Canada Compliance Slack app is installed",
     "installedIn": "Installed in {{workspace}}",
-    "uninstallConfirmation": "Uninstall the Probo Slack app? Probo will stop receiving Slack events and sending notifications to this workspace.",
-    "messages": { "uninstalled": "The Probo Slack app was uninstalled" },
-    "errors": { "uninstall": "Failed to uninstall the Probo Slack app" },
+    "uninstallConfirmation": "Uninstall the Canada Compliance Slack app? Canada Compliance will stop receiving Slack events and sending notifications to this workspace.",
+    "messages": { "uninstalled": "The Canada Compliance Slack app was uninstalled" },
+    "errors": { "uninstall": "Failed to uninstall the Canada Compliance Slack app" },
     "actions": { "install": "Install", "configure": "Configure", "uninstall": "Uninstall", "uninstalling": "Uninstalling..." }
   },
   "editSamlConfigurationForm": {
@@ -1751,17 +1751,17 @@
     "organizations": {
       "empty": {
         "title": "{{provider}} returned no organizations",
-        "description": "The organization may not have approved Probo's access yet, or the connected account may be a personal account rather than an organization. Entering a slug below only works once Probo has access.",
-        "remediation": "Review Probo's access",
+        "description": "The organization may not have approved Canada Compliance's access yet, or the connected account may be a personal account rather than an organization. Entering a slug below only works once Canada Compliance has access.",
+        "remediation": "Review Canada Compliance's access",
         "manualLabel": "Enter the organization slug manually"
       },
       "unavailable": {
         "reconnectTitle": "{{provider}} is disconnected",
         "credentialsTitle": "{{provider}} credentials are invalid",
         "reconnectDescription": "Reconnect this source to restore access to organizations.",
-        "credentialsDescription": "Probo cannot read this source with the current credentials. Check the credentials and the permissions they carry on {{provider}}.",
+        "credentialsDescription": "Canada Compliance cannot read this source with the current credentials. Check the credentials and the permissions they carry on {{provider}}.",
         "notAuthorizedTitle": "{{provider}} refused this request",
-        "notAuthorizedDescription": "{{provider}} accepted the credential but refused the request Probo made. Check the settings entered for this source, the permissions this credential has on {{provider}}, and whether your plan includes the API Probo uses."
+        "notAuthorizedDescription": "{{provider}} accepted the credential but refused the request Canada Compliance made. Check the settings entered for this source, the permissions this credential has on {{provider}}, and whether your plan includes the API Canada Compliance uses."
       }
     }
   },

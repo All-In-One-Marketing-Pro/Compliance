@@ -341,7 +341,7 @@ function BannerPreview({ showBranding }: { showBranding: boolean }) {
         >
           {t("themeSection.banner.privacyBy")}
           {" "}
-          Probo
+          Canada Compliance
         </div>
       )}
     </div>

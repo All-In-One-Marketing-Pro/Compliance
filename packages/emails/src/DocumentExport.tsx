@@ -31,11 +31,11 @@ export const DocumentExport = () => {
   return (
     <EmailLayout
       subject="Your document export is ready"
-      preview="Your Probo document export finished generating and is ready to download."
+      preview="Your Canada Compliance document export finished generating and is ready to download."
       brandMode="probo"
     >
       <Text className="pe-ink" style={bodyText}>
-        Your Probo document export finished generating and is ready to download.
+        Your Canada Compliance document export finished generating and is ready to download.
       </Text>
 
       <Section style={buttonContainer}>

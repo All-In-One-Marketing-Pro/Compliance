@@ -44,7 +44,7 @@ services:
       # Email notifications
       PROBOD_SMTP_ADDR: "your.smtp.server:587"
       PROBOD_SMTP_TLS_REQUIRED: "false"
-      PROBOD_MAILER_SENDER_NAME: "Probo"
+      PROBOD_MAILER_SENDER_NAME: "Canada Compliance"
       PROBOD_MAILER_SENDER_EMAIL: "no-reply@notification.getprobo.com"
 
       # Chrome for PDF generation

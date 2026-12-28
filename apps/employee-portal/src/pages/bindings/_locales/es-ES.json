@@ -1,7 +1,7 @@
 {
   "bind": {
-    "title": "Conectar Slack con Probo",
-    "description": "Vincule esta cuenta de Slack con su identidad de Probo para que Probot pueda ayudarle.",
+    "title": "Conectar Slack con Canada Compliance",
+    "description": "Vincule esta cuenta de Slack con su identidad de Canada Compliance para que Canada Compliancet pueda ayudarle.",
     "breadcrumb": "Conectar",
     "fields": {
       "tenant": "Espacio de trabajo",
@@ -11,7 +11,7 @@
       "confirm": "Vincular cuenta de Slack"
     },
     "messages": {
-      "linked": "Su cuenta de Slack ya está vinculada con Probo."
+      "linked": "Su cuenta de Slack ya está vinculada con Canada Compliance."
     },
     "missingToken": {
       "title": "No hay ningún enlace de confirmación",
@@ -26,7 +26,7 @@
   "list": {
     "title": "Slack",
     "breadcrumb": "Slack",
-    "description": "Vincule su cuenta de Slack para que Probot pueda ayudarle en esta organización.",
+    "description": "Vincule su cuenta de Slack para que Canada Compliancet pueda ayudarle en esta organización.",
     "connectedDescription": "{{account}} · {{workspace}}",
     "providers": {
       "slack": "Slack"
@@ -51,7 +51,7 @@
     },
     "confirmations": {
       "unlinkTitle": "Desvincular cuenta de Slack",
-      "unlink": "¿Desvincular esta cuenta de Slack? Probot no podrá ayudarle hasta que vuelva a vincularla."
+      "unlink": "¿Desvincular esta cuenta de Slack? Canada Compliancet no podrá ayudarle hasta que vuelva a vincularla."
     }
   }
 }

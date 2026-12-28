@@ -43,7 +43,7 @@ export function Logo({ brandMode = 'organization' }: LogoProps) {
         <Link href="{{.SenderCompanyWebsiteURL}}" style={logoLink}>
           <Img
             src="{{.SenderCompanyLogoURL}}"
-            alt="Probo"
+            alt="Canada Compliance"
             height="22"
             style={proboLogoImg}
           />

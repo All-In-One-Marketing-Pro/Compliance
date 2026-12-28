@@ -31,11 +31,11 @@ export const FrameworkExport = () => {
   return (
     <EmailLayout
       subject="Your framework export is ready"
-      preview="Your Probo framework export finished generating and is ready to download."
+      preview="Your Canada Compliance framework export finished generating and is ready to download."
       brandMode="probo"
     >
       <Text className="pe-ink" style={bodyText}>
-        Your Probo framework export finished generating and is ready to download.
+        Your Canada Compliance framework export finished generating and is ready to download.
       </Text>
 
       <Section style={buttonContainer}>

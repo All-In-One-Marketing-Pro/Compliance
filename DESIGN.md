@@ -1,5 +1,5 @@
 ---
-name: Probo
+name: Canada Compliance
 description: A quiet sand desk for compliance work, with color only for status and action.
 colors:
   sand-1: "#fdfdfc"
@@ -143,7 +143,7 @@ components:
     height: "32px"
 ---
 
-# Design System: Probo
+# Design System: Canada Compliance
 
 ## Overview
 
@@ -189,7 +189,7 @@ The desk is Paper Sand. Hue is rare, and each hue is a 12-step scale with one jo
 - **Quiet text** (`sand-11`, #63635e): secondary text and the label on a soft or outline control.
 - **Ink** (`sand-12`, #21201c): primary text and the label of a selected control.
 
-Status uses the same steps on its own hue. Success green (`green-9`, #30a46c) for a positive solid, with `green-3` / `green-11` for a soft status. Danger red (`red-9`, #e5484d; soft `red-3` / `red-11`). Warning amber (`amber-9`, #ffc53d) and info sky (`sky-9`, #7ce2fe) are light solids: their text is the step-12 ink of that hue (`amber-12`, `sky-12`), not white. Linear (`linear`, #5e6ad2) is one solid for Linear integration, not a Probo scale.
+Status uses the same steps on its own hue. Success green (`green-9`, #30a46c) for a positive solid, with `green-3` / `green-11` for a soft status. Danger red (`red-9`, #e5484d; soft `red-3` / `red-11`). Warning amber (`amber-9`, #ffc53d) and info sky (`sky-9`, #7ce2fe) are light solids: their text is the step-12 ink of that hue (`amber-12`, `sky-12`), not white. Linear (`linear`, #5e6ad2) is one solid for Linear integration, not a Canada Compliance scale.
 
 **The Step Rule.** Every hue runs twelve steps. Steps 1–2 are the page, 3–5 are controls, 6–8 are borders and focus, 9–10 are solid fills, 11–12 are text. A text step is never a fill, except a high-contrast solid, which uses step 12 as the fill and step 1 as the text.
 

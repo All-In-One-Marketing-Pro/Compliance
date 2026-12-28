@@ -8,16 +8,16 @@ web
 
 ## Users
 
-Probo is used by four audiences:
+Canada Compliance is used by four audiences:
 
 - Security teams, keeping their organization's compliance program current.
 - Compliance leads, keeping that same program current.
 - External and internal auditors, reviewing the program.
-- Probo operators, helping a customer get their compliance right.
+- Canada Compliance operators, helping a customer get their compliance right.
 
 ## Product Purpose
 
-Probo is a governance, risk, and compliance platform. A security or compliance team uses it to run the program, an auditor uses it to review the program, and a Probo operator uses it to do that work with a customer. The program covers risk, controls, vendors, privacy, access reviews, audits, and documents, as published in `README.md`. Success is a compliance program that is current and stands up to review.
+Canada Compliance is a governance, risk, and compliance platform. A security or compliance team uses it to run the program, an auditor uses it to review the program, and a Canada Compliance operator uses it to do that work with a customer. The program covers risk, controls, vendors, privacy, access reviews, audits, and documents, as published in `README.md`. Success is a compliance program that is current and stands up to review.
 
 ## Positioning
 
@@ -27,7 +27,7 @@ The same GRC model is operable from the web console, the `prb` CLI, MCP, and Gra
 
 Day-to-day work happens in the web console. The same entities are available through the `prb` CLI, MCP, and GraphQL. An n8n community node is also published. The repository ships three web applications: the console (`apps/console`), the employee portal (`apps/employee-portal`), and the compliance portal (`apps/compliance-portal`).
 
-The product is self-hostable. Probo operators also use it while helping a customer.
+The product is self-hostable. Canada Compliance operators also use it while helping a customer.
 
 ## Capabilities and Constraints
 
@@ -41,7 +41,7 @@ Open: which of the four audiences a given screen is for. Name the audience when 
 
 ## Brand Commitments
 
-The product name is Probo. It is published as open source under the MIT license.
+The product name is Canada Compliance. It is published as open source under the MIT license.
 
 ## Evidence on Hand
 
