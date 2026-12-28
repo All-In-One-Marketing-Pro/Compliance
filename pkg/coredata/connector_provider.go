@@ -116,6 +116,11 @@ const (
 	ConnectorProviderJira            ConnectorProvider = "JIRA"
 	ConnectorProviderJumpCloud       ConnectorProvider = "JUMPCLOUD"
 	ConnectorProviderBambooHR        ConnectorProvider = "BAMBOOHR"
+	ConnectorProviderFreshdesk       ConnectorProvider = "FRESHDESK"
+	ConnectorProviderFreshservice    ConnectorProvider = "FRESHSERVICE"
+	ConnectorProviderKnowBe4         ConnectorProvider = "KNOWBE4"
+	ConnectorProviderBuildkite       ConnectorProvider = "BUILDKITE"
+	ConnectorProviderTerraformCloud  ConnectorProvider = "TERRAFORM_CLOUD"
 )
 
 var (
@@ -210,6 +215,11 @@ func ConnectorProviders() []ConnectorProvider {
 		ConnectorProviderJira,
 		ConnectorProviderJumpCloud,
 		ConnectorProviderBambooHR,
+		ConnectorProviderFreshdesk,
+		ConnectorProviderFreshservice,
+		ConnectorProviderKnowBe4,
+		ConnectorProviderBuildkite,
+		ConnectorProviderTerraformCloud,
 	}
 }
 
@@ -300,7 +310,12 @@ func (v ConnectorProvider) IsValid() bool {
 		ConnectorProviderBitwarden,
 		ConnectorProviderJira,
 		ConnectorProviderJumpCloud,
-		ConnectorProviderBambooHR:
+		ConnectorProviderBambooHR,
+		ConnectorProviderFreshdesk,
+		ConnectorProviderFreshservice,
+		ConnectorProviderKnowBe4,
+		ConnectorProviderBuildkite,
+		ConnectorProviderTerraformCloud:
 		return true
 	}
 

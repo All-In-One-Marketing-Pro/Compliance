@@ -86,6 +86,26 @@ type (
 		CompanyDomain string `json:"company_domain"`
 	}
 
+	FreshdeskConnectorSettings struct {
+		Domain string `json:"domain"`
+	}
+
+	FreshserviceConnectorSettings struct {
+		Domain string `json:"domain"`
+	}
+
+	KnowBe4ConnectorSettings struct {
+		Region string `json:"region,omitempty"`
+	}
+
+	BuildkiteConnectorSettings struct {
+		Organization string `json:"organization"`
+	}
+
+	TerraformCloudConnectorSettings struct {
+		Organization string `json:"organization"`
+	}
+
 	OnePasswordUsersAPISettings struct {
 		AccountID string `json:"account_id"`
 		Region    string `json:"region"`

@@ -156,6 +156,17 @@ enum ConnectorProvider
         @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderJumpCloud")
     BAMBOOHR
         @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderBambooHR")
+    FRESHDESK
+        @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderFreshdesk")
+    FRESHSERVICE
+        @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderFreshservice")
+    KNOWBE4 @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderKnowBe4")
+    BUILDKITE
+        @goEnum(value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderBuildkite")
+    TERRAFORM_CLOUD
+        @goEnum(
+            value: "go.probo.inc/probo/pkg/coredata.ConnectorProviderTerraformCloud"
+        )
 }
 
 enum AzureEnvironment
