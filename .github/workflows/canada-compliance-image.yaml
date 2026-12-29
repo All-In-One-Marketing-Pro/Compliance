@@ -106,16 +106,16 @@ jobs:
           GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
         run: |
           set +e
-          echo "PATCH visibility:"
+          echo "PATCH package:"
           curl -sS -X PATCH \
             -H "Authorization: Bearer ${GH_TOKEN}" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/orgs/All-In-One-Marketing-Pro/packages/container/compliance/visibility" \
+            "https://api.github.com/orgs/All-In-One-Marketing-Pro/packages/container/compliance" \
             -d '{"visibility":"public"}' | head -c 500
           echo
           echo "GET package:"
           curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/orgs/All-In-One-Marketing-Pro/packages/container/compliance" | head -c 500
+            "https://api.github.com/orgs/All-In-One-Marketing-Pro/packages/container/compliance" | grep -o '"visibility": *"[^"]*"' | head -1
           echo
           exit 0
