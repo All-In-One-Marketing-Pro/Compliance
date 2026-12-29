@@ -95,9 +95,25 @@ jobs:
           context: "."
           platforms: "linux/amd64"
           push: true
+          load: true
           tags: |
             ghcr.io/all-in-one-marketing-pro/compliance:main
             ghcr.io/all-in-one-marketing-pro/compliance:${{ github.sha }}
+
+      # The ghcr package cannot be flipped public from the workflow token, so
+      # also export the image as an artifact: the VPS can load it locally with
+      # `docker load` when it cannot pull the private ghcr image.
+      - name: "Export image tar.gz artifact"
+        run: |
+          docker save "ghcr.io/all-in-one-marketing-pro/compliance:${GITHUB_SHA}" | gzip -1 > compliance-image.tar.gz
+          ls -lh compliance-image.tar.gz
+
+      - name: "Upload image artifact"
+        uses: "actions/upload-artifact@v4"
+        with:
+          name: "compliance-image"
+          path: "compliance-image.tar.gz"
+          retention-days: 5
 
       # Coolify pulls the image anonymously, so the container package must be
       # public. Try with the workflow token; print the result for the run log.
