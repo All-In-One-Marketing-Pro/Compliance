@@ -98,3 +98,24 @@ jobs:
           tags: |
             ghcr.io/all-in-one-marketing-pro/compliance:main
             ghcr.io/all-in-one-marketing-pro/compliance:${{ github.sha }}
+
+      # Coolify pulls the image anonymously, so the container package must be
+      # public. Try with the workflow token; print the result for the run log.
+      - name: "Ensure ghcr package is public"
+        env:
+          GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+        run: |
+          set +e
+          echo "PATCH visibility:"
+          curl -sS -X PATCH \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/orgs/All-In-One-Marketing-Pro/packages/container/compliance/visibility" \
+            -d '{"visibility":"public"}' | head -c 500
+          echo
+          echo "GET package:"
+          curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/orgs/All-In-One-Marketing-Pro/packages/container/compliance" | head -c 500
+          echo
+          exit 0
