@@ -233,12 +233,12 @@ func (p *Presenter) getOrganizationVariables(organizationName string) (*CommonVa
 	}
 
 	hasNoCustomLogo := p.config.SenderCompanyLogoPath == "" || p.config.SenderCompanyLogoPath == brand.StaticPath(brand.SenderCompanyLogo)
-	if organizationName != "" && vars.SenderCompanyName == "Probo" && hasNoCustomLogo {
+	if organizationName != "" && vars.SenderCompanyName == "Canada Compliance" && hasNoCustomLogo {
 		vars.SenderCompanyName = organizationName
 		vars.SenderCompanyLogoURL = ""
 		vars.SenderCompanyWebsiteURL = ""
 		vars.SenderCompanyHeadquarterAddress = ""
-		vars.ShowPoweredBy = organizationName != "Probo"
+		vars.ShowPoweredBy = organizationName != "Canada Compliance"
 	}
 
 	return vars, nil

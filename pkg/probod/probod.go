@@ -196,7 +196,7 @@ func New() *Implm {
 				Mailer: MailerConfig{
 					MailerInterval: 60,
 					SenderEmail:    "no-reply@portal.getprobo.com",
-					SenderName:     "Probo",
+					SenderName:     "Canada Compliance",
 					SMTP: SMTPConfig{
 						Addr: "localhost:1025",
 					},

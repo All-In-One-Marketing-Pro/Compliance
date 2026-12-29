@@ -22,9 +22,9 @@ import { useEffect } from "react";
 
 export function usePageTitle(title: string) {
     useEffect(() => {
-        document.title = title + " - Probo";
+        document.title = title + " - Canada Compliance";
         return () => {
-            document.title = "Probo";
+            document.title = "Canada Compliance";
         };
     }, [title]);
 }

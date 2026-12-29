@@ -55,6 +55,9 @@ func linearRegistration() *Registration {
 			},
 			SupportsIncrementalAuth: true,
 		},
+		APIKey: &APIKeyConfig{
+			Auth: APIKeyAuth{Mode: APIKeyAuthHeader, Name: "Authorization"},
+		},
 		NewDriver: func(_ context.Context, c *http.Client, _ *coredata.Connector, _ *log.Logger, ep Endpoints) (drivers.Driver, error) {
 			return drivers.NewLinearDriver(c, ep.APIBase), nil
 		},

@@ -142,6 +142,11 @@ func TestAPIKeyFormatsAcceptAndReject(t *testing.T) {
 			rejected: []string{"you@company.com", keyTail, ":token", "you@company.com:"},
 		},
 		{
+			provider: coredata.ConnectorProviderZendesk,
+			accepted: []string{"agent@company.com/token:" + keyTail},
+			rejected: []string{"agent@company.com/token", keyTail, ":token", "agent@company.com/token:"},
+		},
+		{
 			provider: coredata.ConnectorProviderQualys,
 			accepted: []string{"username:" + keyTail},
 			rejected: []string{"username", keyTail, ":password", "username:"},

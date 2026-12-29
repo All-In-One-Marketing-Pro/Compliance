@@ -127,5 +127,5 @@ func TestFormatSlackNotificationMessageTruncatesAtBlockLimit(t *testing.T) {
 	truncation := blocks[len(blocks)-3].(map[string]any)
 	require.Equal(t, "context", truncation["type"])
 	elements := truncation["elements"].([]any)
-	require.Contains(t, elements[0].(map[string]any)["text"], "only listed in Probo.")
+	require.Contains(t, elements[0].(map[string]any)["text"], "only listed in Canada Compliance.")
 }

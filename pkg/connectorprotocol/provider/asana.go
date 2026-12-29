@@ -57,6 +57,11 @@ func asanaRegistration() *Registration {
 			Scopes:          []string{"default"},
 			ExclusiveScopes: true,
 		},
+		APIKey: &APIKeyConfig{
+			ExtraSettings: []ExtraSetting{
+				{Key: "workspaceGid", Label: "Workspace GID", Required: true},
+			},
+		},
 		// Asana rejects the whole authorize request when it carries a scope
 		// the app no longer offers, so a reconnect must not replay the
 		// granular grant these connectors were created with.

@@ -68,6 +68,12 @@ func vercelRegistration() *Registration {
 				return u, nil
 			},
 		},
+		APIKey: &APIKeyConfig{
+			ExtraSettings: []ExtraSetting{
+				{Key: "teamId", Label: "Team ID", Required: true},
+			},
+			CredentialPage: &CredentialPage{URL: "https://vercel.com/account/tokens"},
+		},
 		NewDriver: func(_ context.Context, c *http.Client, conn *coredata.Connector, _ *log.Logger, ep Endpoints) (drivers.Driver, error) {
 			s, err := coredata.ConnectorSettings[coredata.VercelConnectorSettings](conn)
 			if err != nil {

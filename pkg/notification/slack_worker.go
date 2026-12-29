@@ -1066,7 +1066,7 @@ func slackTruncationBlock(hiddenCount int) map[string]any {
 		noun = "item is"
 	}
 
-	return slackContextBlock(fmt.Sprintf("%d more %s only listed in Probo.", hiddenCount, noun))
+	return slackContextBlock(fmt.Sprintf("%d more %s only listed in Canada Compliance.", hiddenCount, noun))
 }
 
 func formatSlackItemLine(item slackNotificationItem, maxLen int) string {

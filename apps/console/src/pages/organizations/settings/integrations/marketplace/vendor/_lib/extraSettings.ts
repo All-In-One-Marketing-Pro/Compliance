@@ -93,6 +93,36 @@ export function mapAPIKeyExtraSettingToField(
     case "UNIFI":
       if (settingKey === "consoleId") return "unifiConsoleId";
       break;
+    case "GITLAB":
+      if (settingKey === "groupId") return "gitlabGroupId";
+      break;
+    case "ZENDESK":
+      if (settingKey === "subdomain") return "zendeskSubdomain";
+      break;
+    case "ASANA":
+      if (settingKey === "workspaceGid") return "asanaWorkspaceGid";
+      break;
+    case "CLICKUP":
+      if (settingKey === "teamId") return "clickupTeamId";
+      break;
+    case "VERCEL":
+      if (settingKey === "teamId") return "vercelTeamId";
+      break;
+    case "NETLIFY":
+      if (settingKey === "accountSlug") return "netlifyAccountSlug";
+      break;
+    case "AZURE_DEVOPS":
+      if (settingKey === "organization") return "azureDevOpsOrganization";
+      break;
+    case "CONFLUENCE":
+      if (settingKey === "siteUrl") return "confluenceSiteUrl";
+      break;
+    case "SPLUNK":
+      if (settingKey === "baseUrl") return "splunkBaseUrl";
+      break;
+    case "QUALYS":
+      if (settingKey === "baseUrl") return "qualysBaseUrl";
+      break;
   }
   return null;
 }
@@ -108,6 +138,9 @@ export function mapClientCredentialsExtraSettingToField(
       break;
     case "BITWARDEN":
       if (settingKey === "region") return "bitwardenRegion";
+      break;
+    case "ONELOGIN":
+      if (settingKey === "region") return "oneLoginRegion";
       break;
   }
   return null;

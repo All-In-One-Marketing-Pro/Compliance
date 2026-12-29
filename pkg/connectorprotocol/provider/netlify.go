@@ -49,6 +49,12 @@ func netlifyRegistration() *Registration {
 			APIBase: "https://api.netlify.com/api/v1",
 		},
 		OAuth2: &OAuth2Config{},
+		APIKey: &APIKeyConfig{
+			ExtraSettings: []ExtraSetting{
+				{Key: "accountSlug", Label: "Account slug", Required: true},
+			},
+			CredentialPage: &CredentialPage{URL: "https://app.netlify.com/user/applications#personal-access-tokens"},
+		},
 		NewDriver: func(_ context.Context, c *http.Client, conn *coredata.Connector, _ *log.Logger, ep Endpoints) (drivers.Driver, error) {
 			s, err := coredata.ConnectorSettings[coredata.NetlifyConnectorSettings](conn)
 			if err != nil {

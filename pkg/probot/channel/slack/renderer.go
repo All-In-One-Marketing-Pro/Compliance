@@ -244,7 +244,7 @@ func renderTruncationBlock(hiddenCount int) map[string]any {
 		"block_id": "truncation",
 		"elements": []any{
 			markdownText(
-				fmt.Sprintf("%d more %s only listed in Probo.", hiddenCount, noun),
+				fmt.Sprintf("%d more %s only listed in Canada Compliance.", hiddenCount, noun),
 				textLimit,
 			),
 		},

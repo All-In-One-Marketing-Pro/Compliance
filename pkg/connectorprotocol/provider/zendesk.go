@@ -24,12 +24,17 @@ import (
 	"context"
 	"fmt"
 	"net/http"
+	"regexp"
 
 	"go.gearno.de/kit/log"
 	"go.probo.inc/probo/pkg/accessreview/drivers"
 	"go.probo.inc/probo/pkg/connectorprotocol"
 	"go.probo.inc/probo/pkg/coredata"
 )
+
+// zendeskAPIKeyPattern asserts the `email/token:api_token` HTTP Basic shape
+// Zendesk uses for API-token authentication.
+var zendeskAPIKeyPattern = regexp.MustCompile(`^[^:\s]+:[^\s]+$`)
 
 func zendeskRegistration() *Registration {
 	// Zendesk is multi-tenant via per-customer subdomain
@@ -55,6 +60,16 @@ func zendeskRegistration() *Registration {
 			Scopes:               []string{"users:read"},
 			BuildAuthURLForSite:  connectorprotocol.ZendeskAuthorizeURL,
 			BuildTokenURLForSite: connectorprotocol.ZendeskTokenURL,
+		},
+		APIKey: &APIKeyConfig{
+			Auth: APIKeyAuth{Mode: APIKeyAuthBasicUserPass},
+			ExtraSettings: []ExtraSetting{
+				{Key: "subdomain", Label: "Zendesk subdomain", Required: true},
+			},
+			KeyFormat: &KeyFormat{
+				Pattern: zendeskAPIKeyPattern,
+				Example: "agent@company.com/token:your_api_token",
+			},
 		},
 		BuildProbeURL: buildZendeskProbeURL,
 		NewDriver: func(_ context.Context, c *http.Client, conn *coredata.Connector, _ *log.Logger, _ Endpoints) (drivers.Driver, error) {

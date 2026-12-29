@@ -252,7 +252,7 @@ func TestRenderMessageIntent_TruncatesWithinSlackBlockLimit(t *testing.T) {
 
 	noticeText, ok := elements(t, notice, "elements")[0].(map[string]any)
 	require.True(t, ok)
-	assert.Equal(t, "16 more items are only listed in Probo.", noticeText["text"])
+	assert.Equal(t, "16 more items are only listed in Canada Compliance.", noticeText["text"])
 }
 
 func TestRenderMessageIntent_OmitsBlocksForPlainText(t *testing.T) {

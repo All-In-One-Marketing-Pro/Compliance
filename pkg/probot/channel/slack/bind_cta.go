@@ -44,7 +44,7 @@ func bindRequiredBlocks(bindURL string) []any {
 			"text": map[string]any{
 				"type": "mrkdwn",
 				"text": "Link your *Probo* account before I can help you here. " +
-					"You'll confirm the connection while signed in to Probo.",
+					"You'll confirm the connection while signed in to Canada Compliance.",
 			},
 		},
 		map[string]any{

@@ -72,7 +72,7 @@ func TestHandleConnectorOAuth2ClientMetadata(t *testing.T) {
 	assert.Equal(t, []string{"https://probo.example.com/api/console/v1/connectors/complete"}, doc.RedirectURIs)
 	// ...while the brand fields shown on the consent screen are the canonical
 	// Probo product identity, NOT the per-tenant deployment URL.
-	assert.Equal(t, "Probo", doc.ClientName)
+	assert.Equal(t, "Canada Compliance", doc.ClientName)
 	assert.Equal(t, "https://www.probo.com", doc.ClientURI)
 	assert.Equal(t, "https://www.probo.com/probo-logo-only.svg", doc.LogoURI)
 	assert.Equal(t, "none", doc.TokenEndpointAuthMethod, "public client must advertise token_endpoint_auth_method none")

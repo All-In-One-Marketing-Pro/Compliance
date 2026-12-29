@@ -458,6 +458,74 @@ func apiKeyConnectorSettings(input types.CreateAPIKeyConnectorInput) (json.RawMe
 		}
 
 		return json.Marshal(&coredata.SegmentConnectorSettings{BaseURL: baseURL})
+	case coredata.ConnectorProviderGitLab:
+		if input.GitlabGroupID == nil || strings.TrimSpace(*input.GitlabGroupID) == "" {
+			return nil, fmt.Errorf("cannot create gitlab connector: gitlabGroupId is required")
+		}
+
+		return json.Marshal(&coredata.GitLabConnectorSettings{GroupID: strings.TrimSpace(*input.GitlabGroupID)})
+	case coredata.ConnectorProviderZendesk:
+		if input.ZendeskSubdomain == nil || strings.TrimSpace(*input.ZendeskSubdomain) == "" {
+			return nil, fmt.Errorf("cannot create zendesk connector: zendeskSubdomain is required")
+		}
+
+		subdomain := strings.ToLower(strings.TrimSpace(*input.ZendeskSubdomain))
+		if !connectorprotocol.IsValidZendeskSubdomain(subdomain) {
+			return nil, fmt.Errorf("cannot create zendesk connector: zendeskSubdomain must be the subdomain only, for example acme from acme.zendesk.com")
+		}
+
+		return json.Marshal(&coredata.ZendeskConnectorSettings{Subdomain: subdomain})
+	case coredata.ConnectorProviderAsana:
+		if input.AsanaWorkspaceGid == nil || strings.TrimSpace(*input.AsanaWorkspaceGid) == "" {
+			return nil, fmt.Errorf("cannot create asana connector: asanaWorkspaceGid is required")
+		}
+
+		return json.Marshal(&coredata.AsanaConnectorSettings{WorkspaceGID: strings.TrimSpace(*input.AsanaWorkspaceGid)})
+	case coredata.ConnectorProviderClickUp:
+		if input.ClickupTeamID == nil || strings.TrimSpace(*input.ClickupTeamID) == "" {
+			return nil, fmt.Errorf("cannot create clickup connector: clickupTeamId is required")
+		}
+
+		return json.Marshal(&coredata.ClickUpConnectorSettings{TeamID: strings.TrimSpace(*input.ClickupTeamID)})
+	case coredata.ConnectorProviderVercel:
+		if input.VercelTeamID == nil || strings.TrimSpace(*input.VercelTeamID) == "" {
+			return nil, fmt.Errorf("cannot create vercel connector: vercelTeamId is required")
+		}
+
+		return json.Marshal(&coredata.VercelConnectorSettings{TeamID: strings.TrimSpace(*input.VercelTeamID)})
+	case coredata.ConnectorProviderNetlify:
+		if input.NetlifyAccountSlug == nil || strings.TrimSpace(*input.NetlifyAccountSlug) == "" {
+			return nil, fmt.Errorf("cannot create netlify connector: netlifyAccountSlug is required")
+		}
+
+		return json.Marshal(&coredata.NetlifyConnectorSettings{AccountSlug: strings.TrimSpace(*input.NetlifyAccountSlug)})
+	case coredata.ConnectorProviderAzureDevOps:
+		if input.AzureDevOpsOrganization == nil || strings.TrimSpace(*input.AzureDevOpsOrganization) == "" {
+			return nil, fmt.Errorf("cannot create azure devops connector: azureDevOpsOrganization is required")
+		}
+
+		return json.Marshal(&coredata.AzureDevOpsConnectorSettings{Organization: strings.TrimSpace(*input.AzureDevOpsOrganization)})
+	case coredata.ConnectorProviderConfluence:
+		siteURL, err := instanceBaseURL(input.ConfluenceSiteURL, "confluence", "confluenceSiteUrl", true)
+		if err != nil {
+			return nil, err
+		}
+
+		return json.Marshal(&coredata.ConfluenceConnectorSettings{SiteURL: siteURL})
+	case coredata.ConnectorProviderSplunk:
+		baseURL, err := instanceBaseURL(input.SplunkBaseURL, "splunk", "splunkBaseUrl", true)
+		if err != nil {
+			return nil, err
+		}
+
+		return json.Marshal(&coredata.SplunkConnectorSettings{BaseURL: baseURL})
+	case coredata.ConnectorProviderQualys:
+		baseURL, err := instanceBaseURL(input.QualysBaseURL, "qualys", "qualysBaseUrl", true)
+		if err != nil {
+			return nil, err
+		}
+
+		return json.Marshal(&coredata.QualysConnectorSettings{BaseURL: baseURL})
 	}
 
 	return nil, nil
@@ -510,6 +578,19 @@ func clientCredentialsConnectorSettings(input types.CreateClientCredentialsConne
 				OrganizationID: orgID,
 			},
 		)
+	case coredata.ConnectorProviderOneLogin:
+		region := ""
+		if input.OneLoginRegion != nil {
+			region = strings.ToLower(strings.TrimSpace(*input.OneLoginRegion))
+		}
+
+		switch region {
+		case "", "us", "eu":
+		default:
+			return nil, fmt.Errorf("cannot create onelogin connector: oneLoginRegion must be us or eu")
+		}
+
+		return json.Marshal(&coredata.OneLoginConnectorSettings{Region: region})
 	}
 
 	return nil, nil

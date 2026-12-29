@@ -159,7 +159,7 @@ function PoweredBy() {
   return (
     <>
       <span style={{ verticalAlign: 'middle' }}>Sent via </span>
-      <Link href="https://www.probo.com" className="pe-muted" style={poweredByLink}>
+      <Link href="{{.DisplayBaseURL}}" className="pe-muted" style={poweredByLink}>
         <Img
           src="{{.PoweredByLogoURL}}"
           alt="Canada Compliance"

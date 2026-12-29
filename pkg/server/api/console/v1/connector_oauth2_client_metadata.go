@@ -60,7 +60,7 @@ type oauth2ClientMetadata struct {
 func handleConnectorOAuth2ClientMetadata(baseURL *baseurl.BaseURL) http.HandlerFunc {
 	doc := oauth2ClientMetadata{
 		ClientID:                baseURL.WithPath(connectorprotocol.CIMDMetadataPath).MustString(),
-		ClientName:              "Probo",
+		ClientName:              "Canada Compliance",
 		ClientURI:               proboBrandURI,
 		LogoURI:                 proboLogoURI,
 		RedirectURIs:            []string{baseURL.WithPath(connectorprotocol.CallbackPath).MustString()},

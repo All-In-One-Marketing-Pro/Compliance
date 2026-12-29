@@ -45,6 +45,9 @@ func mondayRegistration() *Registration {
 		OAuth2: &OAuth2Config{
 			Scopes: []string{"users:read", "account:read"},
 		},
+		APIKey: &APIKeyConfig{
+			Auth: APIKeyAuth{Mode: APIKeyAuthHeader, Name: "Authorization"},
+		},
 		NewDriver: func(_ context.Context, c *http.Client, _ *coredata.Connector, _ *log.Logger, ep Endpoints) (drivers.Driver, error) {
 			return drivers.NewMondayDriver(c, ep.APIBase), nil
 		},

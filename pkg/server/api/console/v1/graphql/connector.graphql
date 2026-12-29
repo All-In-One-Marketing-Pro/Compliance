@@ -760,6 +760,16 @@ input CreateAPIKeyConnectorInput {
     retoolBaseUrl: String
     twingateNetwork: String
     unifiConsoleId: String
+    gitlabGroupId: String
+    zendeskSubdomain: String
+    asanaWorkspaceGid: String
+    clickupTeamId: String
+    vercelTeamId: String
+    netlifyAccountSlug: String
+    azureDevOpsOrganization: String
+    confluenceSiteUrl: String
+    splunkBaseUrl: String
+    qualysBaseUrl: String
 }
 
 type CreateAPIKeyConnectorPayload {
@@ -797,6 +807,7 @@ input CreateClientCredentialsConnectorInput {
     (bitwarden.eu).
     """
     bitwardenRegion: String
+    oneLoginRegion: String
 }
 
 type CreateClientCredentialsConnectorPayload {

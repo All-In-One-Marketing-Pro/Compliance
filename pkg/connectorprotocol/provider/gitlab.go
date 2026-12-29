@@ -50,6 +50,12 @@ func gitlabRegistration() *Registration {
 		OAuth2: &OAuth2Config{
 			Scopes: []string{"read_api"},
 		},
+		APIKey: &APIKeyConfig{
+			ExtraSettings: []ExtraSetting{
+				{Key: "groupId", Label: "Group ID", Required: true},
+			},
+			CredentialPage: &CredentialPage{URL: "https://gitlab.com/-/user_settings/personal_access_tokens"},
+		},
 		NewDriver: func(_ context.Context, c *http.Client, conn *coredata.Connector, _ *log.Logger, ep Endpoints) (drivers.Driver, error) {
 			s, err := coredata.ConnectorSettings[coredata.GitLabConnectorSettings](conn)
 			if err != nil {

@@ -92,7 +92,7 @@ const (
 	TokenTypePasswordReset          = "password_reset"
 	TokenTypeMagicLink              = "magic_link"
 
-	magicLinkDefaultSenderName = "Probo"
+	magicLinkDefaultSenderName = "Canada Compliance"
 )
 
 func NewAuthService(svc *Service) *AuthService {
